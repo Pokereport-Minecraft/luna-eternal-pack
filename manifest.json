@@ -1,5 +1,5 @@
 {
-  "packVersion": "0.4.84",
+  "packVersion": "0.4.85",
   "minecraft": "1.21.1",
   "fabricLoader": "0.19.5",
   "server": {
@@ -1579,13 +1579,13 @@
       "sha512": "febf3c680fcb9217e257265f28a25ea9e0696699bfa88cafa7a721d0752f6da525af9b2e340774753f8ff6b04b897851b3de1b9d5a44301aca91cebb81566cfc"
     },
     {
-      "path": "mods/luna-intelligence-0.3.2.jar",
-      "size": 301080,
-      "sha1": "f324d1b94f4a4b02d397b946cfa7ede37f1a2f16",
-      "sha512": "ebd2aede93f0cb96d3c0d642e62f35b1c546c07293eaa1001b2d9f2c1c6f4b2e4e2905c3784fc6b7e91684dc990ae0484feee4ded317f852b320bad59c2556d3",
-      "url": "https://github.com/Pokereport-Minecraft/luna-eternal-pack/releases/download/pack-assets-0.4.84/luna-intelligence-0.3.2.jar",
+      "path": "mods/luna-intelligence-0.3.4.jar",
+      "size": 325913,
+      "sha1": "0b6297f7d6393bd97f6c8ff5a8b737309a488add",
+      "sha512": "740395ead3e055449fa2daa1af75371e9cae0ce28da7b59c72ba2a2225f1cdc1f4b4b7705810a6f2fa2b4225f0b61c7ecc08dce0873a22f1615b178355389fd6",
+      "url": "https://github.com/Pokereport-Minecraft/luna-eternal-pack/releases/download/pack-assets-0.4.85/luna-intelligence-0.3.4.jar",
       "urls": [
-        "https://github.com/Pokereport-Minecraft/luna-eternal-pack/releases/download/pack-assets-0.4.84/luna-intelligence-0.3.2.jar"
+        "https://github.com/Pokereport-Minecraft/luna-eternal-pack/releases/download/pack-assets-0.4.85/luna-intelligence-0.3.4.jar"
       ]
     },
     {
