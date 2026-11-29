@@ -1,5 +1,5 @@
 {
-  "packVersion": "0.4.85",
+  "packVersion": "0.4.86",
   "minecraft": "1.21.1",
   "fabricLoader": "0.19.5",
   "server": {
@@ -1486,12 +1486,12 @@
     },
     {
       "path": "mods/lunaeternal-0.1.0.jar",
-      "size": 338079819,
-      "sha1": "8553ece5454f7ec41c3b99eb057a1edacfdf870d",
+      "size": 338915389,
+      "sha1": "ad8f145b34a00c7eaaae95c98e2f27445edb9c65",
       "sha512": "6a39bcdd6ddd33991eaf66bf77cf8c26d21abc919500ac824243069b9f72a1c76bb2fab681ff3c12de238dc3903d15bee938defb208ea964a998b24eda5bc536",
-      "url": "https://github.com/Pokereport-Minecraft/luna-eternal-pack/releases/download/pack-assets-0.4.84/lunaeternal-cliente-0.4.84.jar",
+      "url": "https://github.com/Pokereport-Minecraft/luna-eternal-pack/releases/download/pack-assets-0.4.86/lunaeternal-0.1.0.jar",
       "urls": [
-        "https://github.com/Pokereport-Minecraft/luna-eternal-pack/releases/download/pack-assets-0.4.84/lunaeternal-cliente-0.4.84.jar"
+        "https://github.com/Pokereport-Minecraft/luna-eternal-pack/releases/download/pack-assets-0.4.86/lunaeternal-0.1.0.jar"
       ]
     },
     {
