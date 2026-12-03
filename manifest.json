@@ -1,5 +1,5 @@
 {
-  "packVersion": "0.4.86",
+  "packVersion": "0.4.90",
   "minecraft": "1.21.1",
   "fabricLoader": "0.19.5",
   "server": {
@@ -391,12 +391,13 @@
       ]
     },
     {
-      "path": "mods/Cobblemon-fabric-1.8.1+1.21.1.jar",
-      "sha1": "ebbf2dad130391cd39c51ffcf83a1b157951e919",
-      "size": 137391338,
-      "url": "https://cdn.modrinth.com/data/MdwFAVRL/versions/gBW3vLC7/Cobblemon-fabric-1.8.1%2B1.21.1.jar",
+      "path": "mods/Cobblemon-fabric-1.8.4+1.21.1.jar",
+      "sha1": "587973321ae6d0762b38a2e19632f5cfdce7c2df",
+      "sha512": "8ba3bc7eb0bb6d52309ca339dfc9fb11adcffebe36d183e0a8df7c8e741edbcbc436c60cc877fd2b42aa224670825cf4f55946676b58ecf0e998f9feae2173c2",
+      "size": 139966403,
+      "url": "https://cdn.modrinth.com/data/MdwFAVRL/versions/PdOzYHKU/Cobblemon-fabric-1.8.4%2B1.21.1.jar",
       "urls": [
-        "https://cdn.modrinth.com/data/MdwFAVRL/versions/gBW3vLC7/Cobblemon-fabric-1.8.1%2B1.21.1.jar"
+        "https://cdn.modrinth.com/data/MdwFAVRL/versions/PdOzYHKU/Cobblemon-fabric-1.8.4%2B1.21.1.jar"
       ]
     },
     {
@@ -475,12 +476,13 @@
       ]
     },
     {
-      "path": "mods/fightorflight-fabric-0.11.0.jar",
-      "sha1": "d3031a632dc5e4300ce273051ddfe0c2ad64859c",
-      "size": 1446545,
-      "url": "https://cdn.modrinth.com/data/cTdIg5HZ/versions/CHXL2ka3/fightorflight-fabric-0.11.0.jar",
+      "path": "mods/fightorflight-fabric-0.11.3.jar",
+      "sha1": "b5760bd2a7a80a0c21f26c96855bd8541511deee",
+      "sha512": "0e4deaae7d5b2f89afa83a4cd6e30295f7a4a8314dfaf5c5fd6b13b8bd0df0a77f20e67970b5a853e51d3e42b6e5cb5e0b02a7ff98a78868c81fec832c863ce1",
+      "size": 1481485,
+      "url": "https://cdn.modrinth.com/data/cTdIg5HZ/versions/FALL8mct/fightorflight-fabric-0.11.3.jar",
       "urls": [
-        "https://cdn.modrinth.com/data/cTdIg5HZ/versions/CHXL2ka3/fightorflight-fabric-0.11.0.jar"
+        "https://cdn.modrinth.com/data/cTdIg5HZ/versions/FALL8mct/fightorflight-fabric-0.11.3.jar"
       ]
     },
     {
@@ -493,12 +495,13 @@
       ]
     },
     {
-      "path": "mods/tmcraft-1.4.19+1.8.1.jar",
-      "sha1": "6ea2ae4687c34e03f99a8270a07985ad690d9504",
-      "size": 6505567,
-      "url": "https://cdn.modrinth.com/data/HU6mkUZs/versions/cP1BvBXr/tmcraft-1.4.19%2B1.8.1.jar",
+      "path": "mods/tmcraft-1.4.19+1.8.4.jar",
+      "sha1": "04c86dd02a2802d4eb934ebbc07593eedbb2efac",
+      "sha512": "7eadcca8c32c1ac4a9bca072e227c7f3988ab21173f6b57002a9a96b0d23afd7e49dd47800da65883d004118c6fdd1f7c0a93038ce2d4844f2caabb8a025ea9b",
+      "size": 6505640,
+      "url": "https://cdn.modrinth.com/data/HU6mkUZs/versions/aZiPJqde/tmcraft-1.4.19%2B1.8.4.jar",
       "urls": [
-        "https://cdn.modrinth.com/data/HU6mkUZs/versions/cP1BvBXr/tmcraft-1.4.19%2B1.8.1.jar"
+        "https://cdn.modrinth.com/data/HU6mkUZs/versions/aZiPJqde/tmcraft-1.4.19%2B1.8.4.jar"
       ]
     },
     {
@@ -703,12 +706,13 @@
       ]
     },
     {
-      "path": "mods/mega_showdown-fabric-1.2.0+1.8.1+1.21.1-release.jar",
-      "sha1": "2de9508dacfdc19ec05c8979c5dfe205fc6d7525",
-      "size": 20152218,
-      "url": "https://cdn.modrinth.com/data/SszvX85I/versions/TKdAixuR/mega_showdown-fabric-1.2.0%2B1.8.1%2B1.21.1-release.jar",
+      "path": "mods/mega_showdown-fabric-1.3.3+1.8.4+1.21.1-release.jar",
+      "sha1": "4330a4a1e6ca10aabe5ae1d1956687ead17f2673",
+      "sha512": "286db78d509bc6a3501b88e4ccca8beacf22ebe0e44ff9af475a4419819fc67c4d10562572155b80a95b8f8a49ce7fc296fd8194daf1f557d85a8855cf21f7c3",
+      "size": 20262744,
+      "url": "https://cdn.modrinth.com/data/SszvX85I/versions/pToIDLtC/mega_showdown-fabric-1.3.3%2B1.8.4%2B1.21.1-release.jar",
       "urls": [
-        "https://cdn.modrinth.com/data/SszvX85I/versions/TKdAixuR/mega_showdown-fabric-1.2.0%2B1.8.1%2B1.21.1-release.jar"
+        "https://cdn.modrinth.com/data/SszvX85I/versions/pToIDLtC/mega_showdown-fabric-1.3.3%2B1.8.4%2B1.21.1-release.jar"
       ]
     },
     {
@@ -1207,14 +1211,15 @@
     },
     {
       "path": "resourcepacks",
-      "sha1": "bf75d4cbd55a2db28c6b623f55b3c1330d804a98",
-      "size": 15417019,
-      "url": "https://github.com/Pokereport-Minecraft/luna-eternal-pack/releases/download/pack-assets/resourcepacks-bf75d4cbd5.zip",
       "archive": true,
       "keepExisting": true,
       "once": true,
+      "sha1": "434525ffb6d875a2e875b007852c568b2c54a6aa",
+      "sha512": "cf8a77d089df6d29ab98852c84f40c92026f89d79d380a3d96578f85294942b2cce158a8ebb77f7fa2fa30d414864f702b71ad370b3848179a93d1360c37ec84",
+      "size": 15386022,
+      "url": "https://github.com/Pokereport-Minecraft/luna-eternal-pack/releases/download/pack-assets-0.4.89/resourcepacks-0489.zip",
       "urls": [
-        "https://github.com/Pokereport-Minecraft/luna-eternal-pack/releases/download/pack-assets/resourcepacks-bf75d4cbd5.zip"
+        "https://github.com/Pokereport-Minecraft/luna-eternal-pack/releases/download/pack-assets-0.4.89/resourcepacks-0489.zip"
       ]
     },
     {
@@ -1241,13 +1246,13 @@
     },
     {
       "path": "options.txt",
-      "sha1": "9996ad7a142ca9c9f9c616c7753196b76653315e",
-      "size": 10258,
-      "url": "https://github.com/Pokereport-Minecraft/luna-eternal-pack/releases/download/pack-assets-0.4.79/player-defaults-0479-options.txt",
       "once": true,
-      "sha512": "73f3a9b51e2a18c7fe636f34f58ba8594a0fec04cdff5bec54ee1d0e5d01c1eaf640f9455d8554b295ae10f9aad0e558b853c6199908505aed28165c92a16938",
+      "sha1": "b7a314ecf709479ddc6d57620a895f5d5178f9a5",
+      "sha512": "0cec9f4e958d2efe87ec16e90583250737c9dfe0db9cc3907f008dacf38b1b839a55b3c27d179a3de09e1e5d722503bf2cfbdc170eff3906de325dc3bfcc9c93",
+      "size": 10053,
+      "url": "https://github.com/Pokereport-Minecraft/luna-eternal-pack/releases/download/pack-assets-0.4.88/player-defaults-0488-options.txt",
       "urls": [
-        "https://github.com/Pokereport-Minecraft/luna-eternal-pack/releases/download/pack-assets-0.4.79/player-defaults-0479-options.txt"
+        "https://github.com/Pokereport-Minecraft/luna-eternal-pack/releases/download/pack-assets-0.4.88/player-defaults-0488-options.txt"
       ]
     },
     {
@@ -1314,12 +1319,13 @@
       ]
     },
     {
-      "path": "mods/rctapi-poXTxoNY.jar",
-      "sha1": "0f4b58e94373344cb3a61674488a6f537ec14e31",
-      "size": 257750,
-      "url": "https://cdn.modrinth.com/data/CBfM2yw7/versions/poXTxoNY/rctapi-fabric-1.21.1-0.16.0-beta.jar",
+      "path": "mods/rctapi-fabric-1.21.1-0.16.2-beta.jar",
+      "sha1": "3514532fea28e2e1160894428302eb1000af8459",
+      "sha512": "e53f223229454f101a5cdc25c0a85a964b680535b4f85b490f7bca0e9481309e4db40c029be0fd2ed6473c9f1b58657c5dc84e01d16f66e85ddce232abbb02b9",
+      "size": 267864,
+      "url": "https://cdn.modrinth.com/data/CBfM2yw7/versions/DoQNDXAU/rctapi-fabric-1.21.1-0.16.2-beta.jar",
       "urls": [
-        "https://cdn.modrinth.com/data/CBfM2yw7/versions/poXTxoNY/rctapi-fabric-1.21.1-0.16.0-beta.jar"
+        "https://cdn.modrinth.com/data/CBfM2yw7/versions/DoQNDXAU/rctapi-fabric-1.21.1-0.16.2-beta.jar"
       ]
     },
     {
@@ -1332,21 +1338,23 @@
       ]
     },
     {
-      "path": "mods/Cobbreeding-fabric-2.3.0.jar",
-      "sha1": "8bf8f20f8c5939395a9fbfda4f8e368b2889ea30",
-      "size": 475711,
-      "url": "https://cdn.modrinth.com/data/ItmVb4zY/versions/dED6lApR/Cobbreeding-fabric-2.3.0.jar",
+      "path": "mods/Cobbreeding-fabric-2.4.1.jar",
+      "sha1": "4de6e86541ab2d94b1327ce68a26771e8f33f030",
+      "sha512": "5c1d192d82d61b47233625a4780600c81eb7d807103bf40954ea2d55fca4e1e71d9d45168d2cb1e55fe96d0cb92b6f5d702bfc7090702907bc51412dc1e4e468",
+      "size": 477771,
+      "url": "https://cdn.modrinth.com/data/ItmVb4zY/versions/QEX1BKMf/Cobbreeding-fabric-2.4.1.jar",
       "urls": [
-        "https://cdn.modrinth.com/data/ItmVb4zY/versions/dED6lApR/Cobbreeding-fabric-2.3.0.jar"
+        "https://cdn.modrinth.com/data/ItmVb4zY/versions/QEX1BKMf/Cobbreeding-fabric-2.4.1.jar"
       ]
     },
     {
       "path": "mods/lunaneon-0.1.0.jar",
-      "sha1": "1c8bd744f49099ebcaf8a235924be5418c5b3290",
-      "size": 5843451,
-      "url": "https://github.com/Pokereport-Minecraft/luna-eternal-pack/releases/download/pack-assets/lunaneon-0.1.0-1c8bd744f4.jar",
+      "sha1": "cc0b4da7b34cba77f1f7827d069e740b3b6a1d2e",
+      "sha512": "f150bc2e5b880a20d863c05cca3a2d672d6bfa48d91e397a180207ef0f6a3febea210dff539a0a5d2ab688c7e785f917f88d8141ea7553227528cb74ca12a67e",
+      "size": 5755410,
+      "url": "https://github.com/Pokereport-Minecraft/luna-eternal-pack/releases/download/pack-assets-0.4.89/lunaneon-0.1.0.jar",
       "urls": [
-        "https://github.com/Pokereport-Minecraft/luna-eternal-pack/releases/download/pack-assets/lunaneon-0.1.0-1c8bd744f4.jar"
+        "https://github.com/Pokereport-Minecraft/luna-eternal-pack/releases/download/pack-assets-0.4.89/lunaneon-0.1.0.jar"
       ]
     },
     {
@@ -1423,11 +1431,12 @@
     },
     {
       "path": "resourcepacks/COBBLEVERSE RP.zip",
-      "sha1": "30b81d6e901917b813bd595517a7df5a1c3646fe",
-      "size": 2110381,
-      "url": "https://github.com/Pokereport-Minecraft/luna-eternal-pack/releases/download/pack-assets-0.4.57/COBBLEVERSE-RP-legendarios-0.4.57.zip",
+      "sha1": "52ba56634a7eab542d4157bc33f0b9429eddd4b2",
+      "sha512": "f8b7a89723448aff7e5e0f9de8fb4cec006161c6a7b0910e5f78d5a8a63e699538156892423e5855e5ff91b3b7aad0377373d1c083d2b964fec5ec64532fdc93",
+      "size": 1960307,
+      "url": "https://github.com/Pokereport-Minecraft/luna-eternal-pack/releases/download/pack-assets-0.4.88/COBBLEVERSE-RP-0.4.88.zip",
       "urls": [
-        "https://github.com/Pokereport-Minecraft/luna-eternal-pack/releases/download/pack-assets-0.4.57/COBBLEVERSE-RP-legendarios-0.4.57.zip"
+        "https://github.com/Pokereport-Minecraft/luna-eternal-pack/releases/download/pack-assets-0.4.88/COBBLEVERSE-RP-0.4.88.zip"
       ]
     },
     {
@@ -1450,11 +1459,12 @@
     },
     {
       "path": "mods/PokeReport-Ash-Greninja-1.21.1-black-november.jar",
-      "sha1": "c690179b718dac91018bf2d8b4eee3d723e5de52",
-      "size": 504944,
-      "url": "https://github.com/Pokereport-Minecraft/luna-eternal-pack/releases/download/pack-assets-0.4.52/PokeReport-Ash-Greninja-1.21.1-black-november-916b3f5d54.jar",
+      "sha1": "ecd23821e51f28915de6460ccb4c20903529d57e",
+      "sha512": "e0ee2655cb9e2a0ba0743f5244c703c36e76171201a79316671a85955be0043cc56a7550a17b049e13e97b2af14654a454b7a495382b2e5bb6308e6157e35fc5",
+      "size": 504950,
+      "url": "https://github.com/Pokereport-Minecraft/luna-eternal-pack/releases/download/pack-assets-0.4.88/PokeReport-Ash-Greninja-1.21.1-black-november.jar",
       "urls": [
-        "https://github.com/Pokereport-Minecraft/luna-eternal-pack/releases/download/pack-assets-0.4.52/PokeReport-Ash-Greninja-1.21.1-black-november-916b3f5d54.jar"
+        "https://github.com/Pokereport-Minecraft/luna-eternal-pack/releases/download/pack-assets-0.4.88/PokeReport-Ash-Greninja-1.21.1-black-november.jar"
       ]
     },
     {
@@ -1486,12 +1496,12 @@
     },
     {
       "path": "mods/lunaeternal-0.1.0.jar",
-      "size": 338915389,
-      "sha1": "ad8f145b34a00c7eaaae95c98e2f27445edb9c65",
-      "sha512": "6a39bcdd6ddd33991eaf66bf77cf8c26d21abc919500ac824243069b9f72a1c76bb2fab681ff3c12de238dc3903d15bee938defb208ea964a998b24eda5bc536",
-      "url": "https://github.com/Pokereport-Minecraft/luna-eternal-pack/releases/download/pack-assets-0.4.86/lunaeternal-0.1.0.jar",
+      "sha1": "cdda7eaf86c9900daf597e87f2057f1b812deab5",
+      "sha512": "1b4d72ede8462d4aca6b466bc1ebd89c6bed92d0e144c2f7a4b25d3b2d68e78355dde8e88c49ac7d3716b7eeeea14d2d982435b73a33623588d1ce5e4a85c694",
+      "size": 347021953,
+      "url": "https://github.com/Pokereport-Minecraft/luna-eternal-pack/releases/download/pack-assets-0.4.88/lunaeternal-0.1.0.jar",
       "urls": [
-        "https://github.com/Pokereport-Minecraft/luna-eternal-pack/releases/download/pack-assets-0.4.86/lunaeternal-0.1.0.jar"
+        "https://github.com/Pokereport-Minecraft/luna-eternal-pack/releases/download/pack-assets-0.4.88/lunaeternal-0.1.0.jar"
       ]
     },
     {
@@ -1504,19 +1514,23 @@
       ]
     },
     {
-      "path": "mods/cobblemon-riders-call-fabric-1.1.1+1.21.1.jar",
-      "sha1": "434da0554fb43d3df901ec581aa51cdd5bbaad43",
-      "size": 613285,
-      "url": "https://cdn.modrinth.com/data/cQIJ55ax/versions/O5vus54N/cobblemon-riders-call-fabric-1.1.1%2B1.21.1.jar"
+      "path": "mods/cobblemon-riders-call-fabric-1.1.4+1.21.1.jar",
+      "sha1": "ba53e27300391384fc0ac35d4f8ebaa7241212af",
+      "sha512": "1d5ad8a703ed20a1fcc1c1874f4d54e3213ba0cea77be144e8bbe961d8c24a59530956303bc5abb53c0242cfa05716af65b33306c5a9c86a736e582cffea488b",
+      "size": 618642,
+      "url": "https://cdn.modrinth.com/data/cQIJ55ax/versions/X4pNhsS7/cobblemon-riders-call-fabric-1.1.4%2B1.21.1.jar",
+      "urls": [
+        "https://cdn.modrinth.com/data/cQIJ55ax/versions/X4pNhsS7/cobblemon-riders-call-fabric-1.1.4%2B1.21.1.jar"
+      ]
     },
     {
       "path": "mods/pokereport-mount-catalog-1.0.0.jar",
-      "sha1": "047ccd72214bf0277d738ece72819f8d8f71fc12",
-      "size": 164380,
-      "url": "https://raw.githubusercontent.com/Pokereport-Minecraft/luna-eternal-pack/177024b701fa6ad25ca69e5c06f97f719063c77d/mods/pokereport-mount-catalog-1.0.0.jar",
+      "sha1": "555846464342abb8d51745545efbbd6727165dd9",
+      "sha512": "1aabd5e8a93098ae51266d94c5ce8d79466aecf233f1f9a545a2fed62ed5057da927db546594b5f93ef3892c69274562a97a2cdd9ac86290033ba0ab0a7dea5e",
+      "size": 164395,
+      "url": "https://github.com/Pokereport-Minecraft/luna-eternal-pack/releases/download/pack-assets-0.4.88/pokereport-mount-catalog-1.0.0.jar",
       "urls": [
-        "https://raw.githubusercontent.com/Pokereport-Minecraft/luna-eternal-pack/177024b701fa6ad25ca69e5c06f97f719063c77d/mods/pokereport-mount-catalog-1.0.0.jar",
-        "https://github.com/Pokereport-Minecraft/luna-eternal-pack/releases/download/pack-assets-0.4.59/pokereport-mount-catalog-1.0.0.jar"
+        "https://github.com/Pokereport-Minecraft/luna-eternal-pack/releases/download/pack-assets-0.4.88/pokereport-mount-catalog-1.0.0.jar"
       ]
     },
     {
@@ -1560,32 +1574,32 @@
     },
     {
       "path": "mods/PokeReport-Ho-Oh-1.21.1-shiny.jar",
-      "size": 964860,
-      "sha1": "d8a931809e9f6d745fe694a3da156e496af93713",
-      "sha512": "42cb5fd97b95649405ce6f80c2065d490efde455238d66a454ffa80eed3422ac55a07ba014e39e4c1abf65132394c6a7adb9ce4029ae177d31cc15fec348b49d",
-      "url": "https://github.com/Pokereport-Minecraft/luna-eternal-pack/releases/download/pack-assets-0.4.84/PokeReport-Ho-Oh-1.21.1-shiny-1500.jar",
+      "sha1": "d25ccccefccd5a4d4161af23e974f77b8de1cd9b",
+      "sha512": "af078bccd8febda30127d6be6a8242008611df7b47141d5e48f849d8ea80328b3135575e228c47582fcb8c1ee50917e6f2b25c2080b6c56011e5f75acfba008f",
+      "size": 965940,
+      "url": "https://github.com/Pokereport-Minecraft/luna-eternal-pack/releases/download/pack-assets-0.4.88/PokeReport-Ho-Oh-1.21.1-shiny-0488.jar",
       "urls": [
-        "https://github.com/Pokereport-Minecraft/luna-eternal-pack/releases/download/pack-assets-0.4.84/PokeReport-Ho-Oh-1.21.1-shiny-1500.jar"
+        "https://github.com/Pokereport-Minecraft/luna-eternal-pack/releases/download/pack-assets-0.4.88/PokeReport-Ho-Oh-1.21.1-shiny-0488.jar"
       ]
     },
     {
-      "path": "mods/pokereport-regional-music-1.0.2.jar",
-      "url": "https://github.com/Pokereport-Minecraft/luna-eternal-pack/releases/download/pack-assets-0.4.81/pokereport-regional-music-1.0.2.jar",
+      "path": "mods/pokereport-regional-music-1.1.0.jar",
+      "sha1": "1aa3934408d1325ff628c40a21b5f649aa8f30dd",
+      "sha512": "0d96fac0bd6fdf93c24c4c64871e9d83654785ecf2e5a0dc57b41473662bae2f538e5672d02f04a7e55bd3cd1a27d50ed1d8a091091b04722b040dbbf5cc3610",
+      "size": 17660,
+      "url": "https://github.com/Pokereport-Minecraft/luna-eternal-pack/releases/download/pack-assets-0.4.88/pokereport-regional-music-1.1.0.jar",
       "urls": [
-        "https://github.com/Pokereport-Minecraft/luna-eternal-pack/releases/download/pack-assets-0.4.81/pokereport-regional-music-1.0.2.jar"
-      ],
-      "size": 11757,
-      "sha1": "22283d96977a715322425ab1d2648fdee8e5b72e",
-      "sha512": "febf3c680fcb9217e257265f28a25ea9e0696699bfa88cafa7a721d0752f6da525af9b2e340774753f8ff6b04b897851b3de1b9d5a44301aca91cebb81566cfc"
+        "https://github.com/Pokereport-Minecraft/luna-eternal-pack/releases/download/pack-assets-0.4.88/pokereport-regional-music-1.1.0.jar"
+      ]
     },
     {
-      "path": "mods/luna-intelligence-0.3.4.jar",
-      "size": 325913,
-      "sha1": "0b6297f7d6393bd97f6c8ff5a8b737309a488add",
-      "sha512": "740395ead3e055449fa2daa1af75371e9cae0ce28da7b59c72ba2a2225f1cdc1f4b4b7705810a6f2fa2b4225f0b61c7ecc08dce0873a22f1615b178355389fd6",
-      "url": "https://github.com/Pokereport-Minecraft/luna-eternal-pack/releases/download/pack-assets-0.4.85/luna-intelligence-0.3.4.jar",
+      "path": "mods/luna-intelligence-0.4.1-rc.1.jar",
+      "sha1": "c4e2dc9c8e17385d5dc93416bccc4e40447c1f9b",
+      "sha512": "5fdeb1a5ec8bb9b1f147ccf9df6c574f94e3272a2095acb5629bf02d269bf98d47f54507189011b2e1581058386c5ddd7c5e4ff5927eedc5ba7a4ab7fda97c6c",
+      "size": 364088,
+      "url": "https://github.com/Pokereport-Minecraft/luna-eternal-pack/releases/download/pack-assets-0.4.90/luna-intelligence-0.4.1-rc.1.jar",
       "urls": [
-        "https://github.com/Pokereport-Minecraft/luna-eternal-pack/releases/download/pack-assets-0.4.85/luna-intelligence-0.3.4.jar"
+        "https://github.com/Pokereport-Minecraft/luna-eternal-pack/releases/download/pack-assets-0.4.90/luna-intelligence-0.4.1-rc.1.jar"
       ]
     },
     {
@@ -1627,6 +1641,16 @@
       "url": "https://github.com/Pokereport-Minecraft/luna-eternal-pack/releases/download/pack-assets-0.4.84/default-keybindings-0.4.84.txt",
       "urls": [
         "https://github.com/Pokereport-Minecraft/luna-eternal-pack/releases/download/pack-assets-0.4.84/default-keybindings-0.4.84.txt"
+      ]
+    },
+    {
+      "path": "resourcepacks/Original Pokemon Battle Music.zip",
+      "sha1": "ee0fce4ed8b046df2fbf707788dc674a290ae430",
+      "sha512": "a932edcfc0d7edb9ed369a1b34e09aa530e21ed47276aae0caf86e63df746a1baf654fcccc5b28deaee668b809cac9230eac87b06277a8e6fbabb551e2e07cc7",
+      "size": 93138424,
+      "url": "https://cdn.modrinth.com/data/60QZU8Md/versions/dLmsslxS/%5BV1.2%5D%20Original%20Pokemon%20Battle%20Music.zip",
+      "urls": [
+        "https://cdn.modrinth.com/data/60QZU8Md/versions/dLmsslxS/%5BV1.2%5D%20Original%20Pokemon%20Battle%20Music.zip"
       ]
     }
   ],
