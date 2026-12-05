@@ -1,5 +1,5 @@
 {
-  "packVersion": "0.4.90",
+  "packVersion": "0.4.91",
   "minecraft": "1.21.1",
   "fabricLoader": "0.19.5",
   "server": {
@@ -1349,12 +1349,12 @@
     },
     {
       "path": "mods/lunaneon-0.1.0.jar",
-      "sha1": "cc0b4da7b34cba77f1f7827d069e740b3b6a1d2e",
+      "sha1": "788ddf0188d3f7feffd982a42c7bea1cb73ae123",
       "sha512": "f150bc2e5b880a20d863c05cca3a2d672d6bfa48d91e397a180207ef0f6a3febea210dff539a0a5d2ab688c7e785f917f88d8141ea7553227528cb74ca12a67e",
-      "size": 5755410,
-      "url": "https://github.com/Pokereport-Minecraft/luna-eternal-pack/releases/download/pack-assets-0.4.89/lunaneon-0.1.0.jar",
+      "size": 6625489,
+      "url": "https://github.com/Pokereport-Minecraft/luna-eternal-pack/releases/download/pack-assets-0.4.91/lunaneon-0.1.0.jar",
       "urls": [
-        "https://github.com/Pokereport-Minecraft/luna-eternal-pack/releases/download/pack-assets-0.4.89/lunaneon-0.1.0.jar"
+        "https://github.com/Pokereport-Minecraft/luna-eternal-pack/releases/download/pack-assets-0.4.91/lunaneon-0.1.0.jar"
       ]
     },
     {
@@ -1496,12 +1496,12 @@
     },
     {
       "path": "mods/lunaeternal-0.1.0.jar",
-      "sha1": "cdda7eaf86c9900daf597e87f2057f1b812deab5",
+      "sha1": "333a75066dc65cec3504a09e2ea95bd772f00b9f",
       "sha512": "1b4d72ede8462d4aca6b466bc1ebd89c6bed92d0e144c2f7a4b25d3b2d68e78355dde8e88c49ac7d3716b7eeeea14d2d982435b73a33623588d1ce5e4a85c694",
-      "size": 347021953,
-      "url": "https://github.com/Pokereport-Minecraft/luna-eternal-pack/releases/download/pack-assets-0.4.88/lunaeternal-0.1.0.jar",
+      "size": 351806460,
+      "url": "https://github.com/Pokereport-Minecraft/luna-eternal-pack/releases/download/pack-assets-0.4.91/lunaeternal-0.1.0.jar",
       "urls": [
-        "https://github.com/Pokereport-Minecraft/luna-eternal-pack/releases/download/pack-assets-0.4.88/lunaeternal-0.1.0.jar"
+        "https://github.com/Pokereport-Minecraft/luna-eternal-pack/releases/download/pack-assets-0.4.91/lunaeternal-0.1.0.jar"
       ]
     },
     {
@@ -1651,6 +1651,24 @@
       "url": "https://cdn.modrinth.com/data/60QZU8Md/versions/dLmsslxS/%5BV1.2%5D%20Original%20Pokemon%20Battle%20Music.zip",
       "urls": [
         "https://cdn.modrinth.com/data/60QZU8Md/versions/dLmsslxS/%5BV1.2%5D%20Original%20Pokemon%20Battle%20Music.zip"
+      ]
+    },
+    {
+      "path": "mods/PokeReport-Legendarios-1.21.1-0.1.0.jar",
+      "sha1": "94d78284c5d335a5a2d3aeca1c170fe722d532f7",
+      "size": 2465093,
+      "url": "https://github.com/Pokereport-Minecraft/luna-eternal-pack/releases/download/pack-assets-0.4.91/PokeReport-Legendarios-1.21.1-0.1.0.jar",
+      "urls": [
+        "https://github.com/Pokereport-Minecraft/luna-eternal-pack/releases/download/pack-assets-0.4.91/PokeReport-Legendarios-1.21.1-0.1.0.jar"
+      ]
+    },
+    {
+      "path": "mods/pokereport-pokegames-0.1.0.jar",
+      "sha1": "29f913d2dc430d7314a0804aec5355ae3be6da63",
+      "size": 4765713,
+      "url": "https://github.com/Pokereport-Minecraft/luna-eternal-pack/releases/download/pack-assets-0.4.91/pokereport-pokegames-0.1.0.jar",
+      "urls": [
+        "https://github.com/Pokereport-Minecraft/luna-eternal-pack/releases/download/pack-assets-0.4.91/pokereport-pokegames-0.1.0.jar"
       ]
     }
   ],
