@@ -1,5 +1,5 @@
 {
-  "packVersion": "0.4.97",
+  "packVersion": "0.4.98",
   "minecraft": "1.21.1",
   "fabricLoader": "0.19.5",
   "server": {
@@ -1496,12 +1496,12 @@
     },
     {
       "path": "mods/lunaeternal-0.1.0.jar",
-      "sha1": "f25add781a9e63a0d099e319098ce12bc7e3d51c",
-      "sha512": "2cd69abcb0920fdae717fc1a848045b12c108aae14983dc0a236117de8b86575fdacb897ecd7348becf168dc31583ed32cdbb3b6fd689ec953212a22b8c1d7ee",
-      "size": 351868257,
-      "url": "https://github.com/Pokereport-Minecraft/luna-eternal-pack/releases/download/pack-assets-0.4.97/lunaeternal-0.1.0.jar",
+      "sha1": "812ee75e1e6ba53d354ffdeee5aaa38d06e2cf98",
+      "sha512": "6b6df7acf9c0e0ce77fe46afcd87c1bdab08c993d6bea28046e66f1d232988bb4c9317ce1099901ca996cda3dbbabb7149e224eebd44af888eae9fd040c236aa",
+      "size": 352020708,
+      "url": "https://github.com/Pokereport-Minecraft/luna-eternal-pack/releases/download/pack-assets-0.4.98/lunaeternal-0.1.0.jar",
       "urls": [
-        "https://github.com/Pokereport-Minecraft/luna-eternal-pack/releases/download/pack-assets-0.4.97/lunaeternal-0.1.0.jar"
+        "https://github.com/Pokereport-Minecraft/luna-eternal-pack/releases/download/pack-assets-0.4.98/lunaeternal-0.1.0.jar"
       ]
     },
     {
@@ -1655,11 +1655,11 @@
     },
     {
       "path": "mods/PokeReport-Legendarios-1.21.1-0.1.0.jar",
-      "sha1": "5677ba4553aa9ad606470e29ea19aaf768a65035",
-      "size": 3294181,
-      "url": "https://github.com/Pokereport-Minecraft/luna-eternal-pack/releases/download/pack-assets-0.4.97/PokeReport-Legendarios-1.21.1-0.1.0.jar",
+      "sha1": "c5bbb1da0a09f6baa2e732b2baa6288510bd12c9",
+      "size": 3332247,
+      "url": "https://github.com/Pokereport-Minecraft/luna-eternal-pack/releases/download/pack-assets-0.4.98/PokeReport-Legendarios-1.21.1-0.1.0.jar",
       "urls": [
-        "https://github.com/Pokereport-Minecraft/luna-eternal-pack/releases/download/pack-assets-0.4.97/PokeReport-Legendarios-1.21.1-0.1.0.jar"
+        "https://github.com/Pokereport-Minecraft/luna-eternal-pack/releases/download/pack-assets-0.4.98/PokeReport-Legendarios-1.21.1-0.1.0.jar"
       ]
     },
     {
