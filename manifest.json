@@ -1,5 +1,5 @@
 {
-  "packVersion": "0.4.93",
+  "packVersion": "0.4.94",
   "minecraft": "1.21.1",
   "fabricLoader": "0.19.5",
   "server": {
@@ -952,12 +952,12 @@
       ]
     },
     {
-      "path": "mods/MoreCobblemonTweaks-fabric-1.3.4.jar",
-      "sha1": "ae639c20db033d52bcf4dea2ebba36ebf14a80e6",
-      "size": 137980,
-      "url": "https://cdn.modrinth.com/data/5KWlJ2HC/versions/tzXJpwG8/MoreCobblemonTweaks-fabric-1.3.4.jar",
+      "path": "mods/MoreCobblemonTweaks-fabric-1.3.6.jar",
+      "sha1": "dcb3cd18977975e3f5a81ef0bf049278233bf88e",
+      "size": 138044,
+      "url": "https://cdn.modrinth.com/data/5KWlJ2HC/versions/g4m18yE2/MoreCobblemonTweaks-fabric-1.3.6.jar",
       "urls": [
-        "https://cdn.modrinth.com/data/5KWlJ2HC/versions/tzXJpwG8/MoreCobblemonTweaks-fabric-1.3.4.jar"
+        "https://cdn.modrinth.com/data/5KWlJ2HC/versions/g4m18yE2/MoreCobblemonTweaks-fabric-1.3.6.jar"
       ]
     },
     {
@@ -1496,12 +1496,12 @@
     },
     {
       "path": "mods/lunaeternal-0.1.0.jar",
-      "sha1": "029f97818f2860279d5df799edaeb6a98b6a6f32",
+      "sha1": "8c04bed659e2bbbb7c24b3f9454abf1380a6b1cb",
       "sha512": "1b4d72ede8462d4aca6b466bc1ebd89c6bed92d0e144c2f7a4b25d3b2d68e78355dde8e88c49ac7d3716b7eeeea14d2d982435b73a33623588d1ce5e4a85c694",
-      "size": 351802279,
-      "url": "https://github.com/Pokereport-Minecraft/luna-eternal-pack/releases/download/pack-assets-0.4.93/lunaeternal-0.1.0.jar",
+      "size": 351865602,
+      "url": "https://github.com/Pokereport-Minecraft/luna-eternal-pack/releases/download/pack-assets-0.4.94/lunaeternal-0.1.0.jar",
       "urls": [
-        "https://github.com/Pokereport-Minecraft/luna-eternal-pack/releases/download/pack-assets-0.4.93/lunaeternal-0.1.0.jar"
+        "https://github.com/Pokereport-Minecraft/luna-eternal-pack/releases/download/pack-assets-0.4.94/lunaeternal-0.1.0.jar"
       ]
     },
     {
@@ -1564,12 +1564,12 @@
     },
     {
       "path": "mods/pokereport-nether-terminal-0.13.0-entrada.jar",
-      "size": 80798749,
-      "sha1": "0f6b865fc958f7d07dcb2c2e3eafdf3c7290cca4",
+      "size": 80729396,
+      "sha1": "074268be235830e903625c1eaca6b39a125b5646",
       "sha512": "8199dbec3a259b32b08332cab4fd39cfdb242ecbd0a9cafc2ca8ba9f9c0eda2b4db3bf9047f35877cc6949d5626b11b719327faff2f4f5d02cc40920e0644ad1",
-      "url": "https://github.com/Pokereport-Minecraft/luna-eternal-pack/releases/download/pack-assets-0.4.84/pokereport-nether-terminal-cliente-0.4.84.jar",
+      "url": "https://github.com/Pokereport-Minecraft/luna-eternal-pack/releases/download/pack-assets-0.4.94/pokereport-nether-terminal-cliente-0.4.94.jar",
       "urls": [
-        "https://github.com/Pokereport-Minecraft/luna-eternal-pack/releases/download/pack-assets-0.4.84/pokereport-nether-terminal-cliente-0.4.84.jar"
+        "https://github.com/Pokereport-Minecraft/luna-eternal-pack/releases/download/pack-assets-0.4.94/pokereport-nether-terminal-cliente-0.4.94.jar"
       ]
     },
     {
@@ -1655,11 +1655,11 @@
     },
     {
       "path": "mods/PokeReport-Legendarios-1.21.1-0.1.0.jar",
-      "sha1": "94d78284c5d335a5a2d3aeca1c170fe722d532f7",
-      "size": 2465093,
-      "url": "https://github.com/Pokereport-Minecraft/luna-eternal-pack/releases/download/pack-assets-0.4.91/PokeReport-Legendarios-1.21.1-0.1.0.jar",
+      "sha1": "bdb058872a0a63109f6cecfb38104fd16a95e117",
+      "size": 3298459,
+      "url": "https://github.com/Pokereport-Minecraft/luna-eternal-pack/releases/download/pack-assets-0.4.94/PokeReport-Legendarios-1.21.1-0.1.0.jar",
       "urls": [
-        "https://github.com/Pokereport-Minecraft/luna-eternal-pack/releases/download/pack-assets-0.4.91/PokeReport-Legendarios-1.21.1-0.1.0.jar"
+        "https://github.com/Pokereport-Minecraft/luna-eternal-pack/releases/download/pack-assets-0.4.94/PokeReport-Legendarios-1.21.1-0.1.0.jar"
       ]
     },
     {
