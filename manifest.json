@@ -1,5 +1,5 @@
 {
-  "packVersion": "0.4.96",
+  "packVersion": "0.4.97",
   "minecraft": "1.21.1",
   "fabricLoader": "0.19.5",
   "server": {
@@ -1496,12 +1496,12 @@
     },
     {
       "path": "mods/lunaeternal-0.1.0.jar",
-      "sha1": "5aef0cb205e5f952fc2ea5defbeef141029649e6",
-      "sha512": "1b4d72ede8462d4aca6b466bc1ebd89c6bed92d0e144c2f7a4b25d3b2d68e78355dde8e88c49ac7d3716b7eeeea14d2d982435b73a33623588d1ce5e4a85c694",
-      "size": 351866458,
-      "url": "https://github.com/Pokereport-Minecraft/luna-eternal-pack/releases/download/pack-assets-0.4.95/lunaeternal-0.1.0.jar",
+      "sha1": "f25add781a9e63a0d099e319098ce12bc7e3d51c",
+      "sha512": "2cd69abcb0920fdae717fc1a848045b12c108aae14983dc0a236117de8b86575fdacb897ecd7348becf168dc31583ed32cdbb3b6fd689ec953212a22b8c1d7ee",
+      "size": 351868257,
+      "url": "https://github.com/Pokereport-Minecraft/luna-eternal-pack/releases/download/pack-assets-0.4.97/lunaeternal-0.1.0.jar",
       "urls": [
-        "https://github.com/Pokereport-Minecraft/luna-eternal-pack/releases/download/pack-assets-0.4.95/lunaeternal-0.1.0.jar"
+        "https://github.com/Pokereport-Minecraft/luna-eternal-pack/releases/download/pack-assets-0.4.97/lunaeternal-0.1.0.jar"
       ]
     },
     {
@@ -1655,11 +1655,11 @@
     },
     {
       "path": "mods/PokeReport-Legendarios-1.21.1-0.1.0.jar",
-      "sha1": "b953ce81b696444e1bfd32a165525db0420bd63f",
-      "size": 3288892,
-      "url": "https://github.com/Pokereport-Minecraft/luna-eternal-pack/releases/download/pack-assets-0.4.96/PokeReport-Legendarios-1.21.1-0.1.0.jar",
+      "sha1": "5677ba4553aa9ad606470e29ea19aaf768a65035",
+      "size": 3294181,
+      "url": "https://github.com/Pokereport-Minecraft/luna-eternal-pack/releases/download/pack-assets-0.4.97/PokeReport-Legendarios-1.21.1-0.1.0.jar",
       "urls": [
-        "https://github.com/Pokereport-Minecraft/luna-eternal-pack/releases/download/pack-assets-0.4.96/PokeReport-Legendarios-1.21.1-0.1.0.jar"
+        "https://github.com/Pokereport-Minecraft/luna-eternal-pack/releases/download/pack-assets-0.4.97/PokeReport-Legendarios-1.21.1-0.1.0.jar"
       ]
     },
     {
@@ -1727,6 +1727,52 @@
       "urls": [
         "https://github.com/Pokereport-Minecraft/luna-eternal-pack/releases/download/pack-assets-0.4.96/player-defaults-f4da0550e2-spatial-gui.json5"
       ]
+    },
+    {
+      "path": "mods/cobbleworkers-fabric-2.0.7+1.8.3.jar",
+      "sha1": "474c57499cfb95100907e7be86cda2a539b79b41",
+      "size": 300895,
+      "url": "https://cdn.modrinth.com/data/i3XVG2gn/versions/QKvjId4J/cobbleworkers-fabric-2.0.7%2B1.8.3.jar",
+      "urls": [
+        "https://cdn.modrinth.com/data/i3XVG2gn/versions/QKvjId4J/cobbleworkers-fabric-2.0.7%2B1.8.3.jar"
+      ]
+    },
+    {
+      "path": "mods/collective-1.21.1-8.88.jar",
+      "sha1": "5cd4ac6351641a06f70190af91c3d55a0f946c2a",
+      "size": 1634642,
+      "url": "https://cdn.modrinth.com/data/e0M1UDsY/versions/MOZ0Ulou/collective-1.21.1-8.88.jar",
+      "urls": [
+        "https://cdn.modrinth.com/data/e0M1UDsY/versions/MOZ0Ulou/collective-1.21.1-8.88.jar"
+      ]
+    },
+    {
+      "path": "mods/treeharvester-1.21.1-11.1.jar",
+      "sha1": "866193022f3849d220c38bb638bd2aa6ce2893b4",
+      "size": 167589,
+      "url": "https://cdn.modrinth.com/data/abooMhox/versions/JIklejIe/treeharvester-1.21.1-11.1.jar",
+      "urls": [
+        "https://cdn.modrinth.com/data/abooMhox/versions/JIklejIe/treeharvester-1.21.1-11.1.jar"
+      ]
+    },
+    {
+      "path": "mods/touch_n_motion_fabric_1.21.1_1.0.5.jar",
+      "sha1": "0eaa39af56b7a21cd27f78f736abd97b4be6dac4",
+      "size": 1121989,
+      "url": "https://github.com/victorkozhokin/emf-compat/releases/download/v2.4.0/touch_n_motion_fabric_1.21.1_1.0.5.jar",
+      "urls": [
+        "https://github.com/victorkozhokin/emf-compat/releases/download/v2.4.0/touch_n_motion_fabric_1.21.1_1.0.5.jar"
+      ]
+    },
+    {
+      "path": "resourcepacks/JustExpressions_v1.2.1.zip",
+      "sha1": "4485a851140d337fa8ecca25939db3be50a3ba59",
+      "size": 262755,
+      "url": "https://cdn.modrinth.com/data/vPaHlT2U/versions/ZNXAMRW4/JustExpressions_v1.2.1.zip",
+      "urls": [
+        "https://cdn.modrinth.com/data/vPaHlT2U/versions/ZNXAMRW4/JustExpressions_v1.2.1.zip"
+      ],
+      "once": true
     }
   ],
   "release_status": "stable"
