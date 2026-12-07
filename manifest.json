@@ -1,5 +1,5 @@
 {
-  "packVersion": "0.4.95",
+  "packVersion": "0.4.96",
   "minecraft": "1.21.1",
   "fabricLoader": "0.19.5",
   "server": {
@@ -716,12 +716,12 @@
       ]
     },
     {
-      "path": "mods/entityculling-fabric-1.10.5-mc1.21.1.jar",
-      "sha1": "7e8c9c44049e6575e75d1fe38d6006306b8d5623",
-      "size": 1595131,
-      "url": "https://cdn.modrinth.com/data/NNAgCjsB/versions/hsWvcyFJ/entityculling-fabric-1.10.5-mc1.21.1.jar",
+      "path": "mods/entityculling-fabric-1.12.2-mc1.21.1.jar",
+      "sha1": "720c5d1bc6cf06e0db8fdde8c8f95fa22c49e86b",
+      "size": 1533920,
+      "url": "https://cdn.modrinth.com/data/NNAgCjsB/versions/sbniofKw/entityculling-fabric-1.12.2-mc1.21.1.jar",
       "urls": [
-        "https://cdn.modrinth.com/data/NNAgCjsB/versions/hsWvcyFJ/entityculling-fabric-1.10.5-mc1.21.1.jar"
+        "https://cdn.modrinth.com/data/NNAgCjsB/versions/sbniofKw/entityculling-fabric-1.12.2-mc1.21.1.jar"
       ]
     },
     {
@@ -1655,11 +1655,11 @@
     },
     {
       "path": "mods/PokeReport-Legendarios-1.21.1-0.1.0.jar",
-      "sha1": "bdb058872a0a63109f6cecfb38104fd16a95e117",
-      "size": 3298459,
-      "url": "https://github.com/Pokereport-Minecraft/luna-eternal-pack/releases/download/pack-assets-0.4.95/PokeReport-Legendarios-1.21.1-0.1.0.jar",
+      "sha1": "b953ce81b696444e1bfd32a165525db0420bd63f",
+      "size": 3288892,
+      "url": "https://github.com/Pokereport-Minecraft/luna-eternal-pack/releases/download/pack-assets-0.4.96/PokeReport-Legendarios-1.21.1-0.1.0.jar",
       "urls": [
-        "https://github.com/Pokereport-Minecraft/luna-eternal-pack/releases/download/pack-assets-0.4.95/PokeReport-Legendarios-1.21.1-0.1.0.jar"
+        "https://github.com/Pokereport-Minecraft/luna-eternal-pack/releases/download/pack-assets-0.4.96/PokeReport-Legendarios-1.21.1-0.1.0.jar"
       ]
     },
     {
@@ -1669,6 +1669,63 @@
       "url": "https://github.com/Pokereport-Minecraft/luna-eternal-pack/releases/download/pack-assets-0.4.91/pokereport-pokegames-0.1.0.jar",
       "urls": [
         "https://github.com/Pokereport-Minecraft/luna-eternal-pack/releases/download/pack-assets-0.4.91/pokereport-pokegames-0.1.0.jar"
+      ]
+    },
+    {
+      "path": "mods/emf_compat_core_fabric_1.21.1_2.4.0.jar",
+      "sha1": "b7241dd9405914d6c3eed1f9e874ac6d427999e0",
+      "size": 194278,
+      "url": "https://cdn.modrinth.com/data/hbGct5uU/versions/7MFYnOJV/emf_compat_core_fabric_1.21.1_2.4.0.jar",
+      "urls": [
+        "https://cdn.modrinth.com/data/hbGct5uU/versions/7MFYnOJV/emf_compat_core_fabric_1.21.1_2.4.0.jar"
+      ]
+    },
+    {
+      "path": "mods/emf_compat_not_enough_animations_fabric_1.21.1_1.2.2.jar",
+      "sha1": "0d83210ac0e4e554ca48d202ee4d9b0234e73e31",
+      "size": 111857,
+      "url": "https://cdn.modrinth.com/data/IGCrWfL7/versions/NyWqJqgs/emf_compat_not_enough_animations_fabric_1.21.1_1.2.2.jar",
+      "urls": [
+        "https://cdn.modrinth.com/data/IGCrWfL7/versions/NyWqJqgs/emf_compat_not_enough_animations_fabric_1.21.1_1.2.2.jar"
+      ]
+    },
+    {
+      "path": "mods/fwa+1.21.1-1.3.10.jar",
+      "sha1": "90672e9fe7eb7b9767c635df880e874af5ee9c87",
+      "size": 420011,
+      "url": "https://cdn.modrinth.com/data/IAzUFvS6/versions/kmS9pLSd/fwa%2B1.21.1-1.3.10.jar",
+      "urls": [
+        "https://cdn.modrinth.com/data/IAzUFvS6/versions/kmS9pLSd/fwa%2B1.21.1-1.3.10.jar"
+      ]
+    },
+    {
+      "path": "mods/spatial-gui-1.13.2+1.21.1-fabric.jar",
+      "sha1": "01df77580508f035d3a62bdecbca84ef944010d7",
+      "size": 308473,
+      "url": "https://cdn.modrinth.com/data/zLBn2IE4/versions/y56GmBGq/spatial-gui-1.13.2%2B1.21.1-fabric.jar",
+      "urls": [
+        "https://cdn.modrinth.com/data/zLBn2IE4/versions/y56GmBGq/spatial-gui-1.13.2%2B1.21.1-fabric.jar"
+      ]
+    },
+    {
+      "path": "resourcepacks/FA+Player-v1.1.zip",
+      "sha1": "122e397af111e3dc5fb6b60004aad9464980f13a",
+      "size": 110203,
+      "url": "https://cdn.modrinth.com/data/TAIMVZCL/versions/Wj7NeGjP/FA%2BPlayer-v1.1.zip",
+      "urls": [
+        "https://cdn.modrinth.com/data/TAIMVZCL/versions/Wj7NeGjP/FA%2BPlayer-v1.1.zip"
+      ],
+      "once": true
+    },
+    {
+      "path": "config/spatial-gui.json5",
+      "once": true,
+      "sha1": "f4da0550e2864bbd9f06566939e5625546ea4f29",
+      "sha512": "3cfa98ef2775ea56df0a59194b54006a428bcd79db035cd1a6118ecbbd3528ad6e36f2aa9847e354cbe479c44775b86d500ee8e7826d1e4ac1903eec4f9cca7d",
+      "size": 4705,
+      "url": "https://github.com/Pokereport-Minecraft/luna-eternal-pack/releases/download/pack-assets-0.4.96/player-defaults-f4da0550e2-spatial-gui.json5",
+      "urls": [
+        "https://github.com/Pokereport-Minecraft/luna-eternal-pack/releases/download/pack-assets-0.4.96/player-defaults-f4da0550e2-spatial-gui.json5"
       ]
     }
   ],
