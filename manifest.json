@@ -1,5 +1,5 @@
 {
-  "packVersion": "0.4.98",
+  "packVersion": "0.4.99",
   "minecraft": "1.21.1",
   "fabricLoader": "0.19.5",
   "server": {
@@ -1496,12 +1496,12 @@
     },
     {
       "path": "mods/lunaeternal-0.1.0.jar",
-      "sha1": "812ee75e1e6ba53d354ffdeee5aaa38d06e2cf98",
-      "sha512": "6b6df7acf9c0e0ce77fe46afcd87c1bdab08c993d6bea28046e66f1d232988bb4c9317ce1099901ca996cda3dbbabb7149e224eebd44af888eae9fd040c236aa",
-      "size": 352020708,
-      "url": "https://github.com/Pokereport-Minecraft/luna-eternal-pack/releases/download/pack-assets-0.4.98/lunaeternal-0.1.0.jar",
+      "sha1": "e2809b2345bc25551541c5292aa602d26ef24add",
+      "sha512": "5a554b6006d95e9c385d478a90070692bde7dbcea9967ff01e510b9a2a383e50dce26f869d97c04b241f8b0d96f44e3870d651a419bcc544f750000bcc57e208",
+      "size": 352057886,
+      "url": "https://github.com/Pokereport-Minecraft/luna-eternal-pack/releases/download/pack-assets-0.4.99/lunaeternal-0.1.0.jar",
       "urls": [
-        "https://github.com/Pokereport-Minecraft/luna-eternal-pack/releases/download/pack-assets-0.4.98/lunaeternal-0.1.0.jar"
+        "https://github.com/Pokereport-Minecraft/luna-eternal-pack/releases/download/pack-assets-0.4.99/lunaeternal-0.1.0.jar"
       ]
     },
     {
@@ -1664,11 +1664,11 @@
     },
     {
       "path": "mods/pokereport-pokegames-0.1.0.jar",
-      "sha1": "29f913d2dc430d7314a0804aec5355ae3be6da63",
-      "size": 4765713,
-      "url": "https://github.com/Pokereport-Minecraft/luna-eternal-pack/releases/download/pack-assets-0.4.91/pokereport-pokegames-0.1.0.jar",
+      "sha1": "9cd28f49a2de5746de33a1c852867d6b4c629d4d",
+      "size": 5749130,
+      "url": "https://github.com/Pokereport-Minecraft/luna-eternal-pack/releases/download/pack-assets-0.4.99/pokereport-pokegames-0.1.0.jar",
       "urls": [
-        "https://github.com/Pokereport-Minecraft/luna-eternal-pack/releases/download/pack-assets-0.4.91/pokereport-pokegames-0.1.0.jar"
+        "https://github.com/Pokereport-Minecraft/luna-eternal-pack/releases/download/pack-assets-0.4.99/pokereport-pokegames-0.1.0.jar"
       ]
     },
     {
