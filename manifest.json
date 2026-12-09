@@ -1,5 +1,5 @@
 {
-  "packVersion": "0.4.99",
+  "packVersion": "0.5.0",
   "minecraft": "1.21.1",
   "fabricLoader": "0.19.5",
   "server": {
@@ -1664,11 +1664,11 @@
     },
     {
       "path": "mods/pokereport-pokegames-0.1.0.jar",
-      "sha1": "9cd28f49a2de5746de33a1c852867d6b4c629d4d",
-      "size": 5749130,
-      "url": "https://github.com/Pokereport-Minecraft/luna-eternal-pack/releases/download/pack-assets-0.4.99/pokereport-pokegames-0.1.0.jar",
+      "sha1": "f2f258e9a4a78f0d7fb1676bb79b838b388f88e5",
+      "size": 7543848,
+      "url": "https://github.com/Pokereport-Minecraft/luna-eternal-pack/releases/download/pack-assets-0.5.0/pokereport-pokegames-0.1.0.jar",
       "urls": [
-        "https://github.com/Pokereport-Minecraft/luna-eternal-pack/releases/download/pack-assets-0.4.99/pokereport-pokegames-0.1.0.jar"
+        "https://github.com/Pokereport-Minecraft/luna-eternal-pack/releases/download/pack-assets-0.5.0/pokereport-pokegames-0.1.0.jar"
       ]
     },
     {
