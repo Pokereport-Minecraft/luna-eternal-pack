@@ -1,5 +1,5 @@
 {
-  "packVersion": "0.5.0",
+  "packVersion": "0.5.1",
   "minecraft": "1.21.1",
   "fabricLoader": "0.19.5",
   "server": {
@@ -1496,12 +1496,12 @@
     },
     {
       "path": "mods/lunaeternal-0.1.0.jar",
-      "sha1": "e2809b2345bc25551541c5292aa602d26ef24add",
-      "sha512": "5a554b6006d95e9c385d478a90070692bde7dbcea9967ff01e510b9a2a383e50dce26f869d97c04b241f8b0d96f44e3870d651a419bcc544f750000bcc57e208",
-      "size": 352057886,
-      "url": "https://github.com/Pokereport-Minecraft/luna-eternal-pack/releases/download/pack-assets-0.4.99/lunaeternal-0.1.0.jar",
+      "sha1": "9b0acc5056a34f87d9203185f77fed9bd046b7bf",
+      "sha512": "04e23ab2da7e353d8c94e7fb3d8cd73b640645ab319f8899957a4ab4611b9d0023e303c8b8d8c0ad05d3736620dee5dc69f1ed32aa92c2b368e31e4eb86e7021",
+      "size": 354094060,
+      "url": "https://github.com/Pokereport-Minecraft/luna-eternal-pack/releases/download/pack-assets-0.5.1/lunaeternal-0.1.0.jar",
       "urls": [
-        "https://github.com/Pokereport-Minecraft/luna-eternal-pack/releases/download/pack-assets-0.4.99/lunaeternal-0.1.0.jar"
+        "https://github.com/Pokereport-Minecraft/luna-eternal-pack/releases/download/pack-assets-0.5.1/lunaeternal-0.1.0.jar"
       ]
     },
     {
@@ -1564,12 +1564,12 @@
     },
     {
       "path": "mods/pokereport-nether-terminal-0.13.0-entrada.jar",
-      "size": 80729396,
-      "sha1": "074268be235830e903625c1eaca6b39a125b5646",
-      "sha512": "8199dbec3a259b32b08332cab4fd39cfdb242ecbd0a9cafc2ca8ba9f9c0eda2b4db3bf9047f35877cc6949d5626b11b719327faff2f4f5d02cc40920e0644ad1",
-      "url": "https://github.com/Pokereport-Minecraft/luna-eternal-pack/releases/download/pack-assets-0.4.95/pokereport-nether-terminal-cliente-0.4.95.jar",
+      "size": 80850127,
+      "sha1": "429e626f238864da139fda9522b71782ffe9a6cc",
+      "sha512": "b0edd5cf9623f34d97492a837ba3e5db56397d6e234b6362b7b6ed1636ef1cbb776489d81e27a1475222e1d6043b0bfee73ca54465ffc3278e17c9341ca4bfe0",
+      "url": "https://github.com/Pokereport-Minecraft/luna-eternal-pack/releases/download/pack-assets-0.5.1/pokereport-nether-terminal-cliente-0.5.1.jar",
       "urls": [
-        "https://github.com/Pokereport-Minecraft/luna-eternal-pack/releases/download/pack-assets-0.4.95/pokereport-nether-terminal-cliente-0.4.95.jar"
+        "https://github.com/Pokereport-Minecraft/luna-eternal-pack/releases/download/pack-assets-0.5.1/pokereport-nether-terminal-cliente-0.5.1.jar"
       ]
     },
     {
@@ -1655,11 +1655,11 @@
     },
     {
       "path": "mods/PokeReport-Legendarios-1.21.1-0.1.0.jar",
-      "sha1": "c5bbb1da0a09f6baa2e732b2baa6288510bd12c9",
-      "size": 3332247,
-      "url": "https://github.com/Pokereport-Minecraft/luna-eternal-pack/releases/download/pack-assets-0.4.98/PokeReport-Legendarios-1.21.1-0.1.0.jar",
+      "sha1": "98a56bf10acb113df978a40cb36bff355b748036",
+      "size": 3353287,
+      "url": "https://github.com/Pokereport-Minecraft/luna-eternal-pack/releases/download/pack-assets-0.5.1/PokeReport-Legendarios-1.21.1-0.1.0.jar",
       "urls": [
-        "https://github.com/Pokereport-Minecraft/luna-eternal-pack/releases/download/pack-assets-0.4.98/PokeReport-Legendarios-1.21.1-0.1.0.jar"
+        "https://github.com/Pokereport-Minecraft/luna-eternal-pack/releases/download/pack-assets-0.5.1/PokeReport-Legendarios-1.21.1-0.1.0.jar"
       ]
     },
     {
