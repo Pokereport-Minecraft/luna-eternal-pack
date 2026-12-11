@@ -1,5 +1,5 @@
 {
-  "packVersion": "0.5.4",
+  "packVersion": "0.5.5",
   "minecraft": "1.21.1",
   "fabricLoader": "0.19.5",
   "server": {
@@ -1776,12 +1776,12 @@
     },
     {
       "path": "mods/PokeReport-PC-Lunar-1.21.1-1.0.0.jar",
-      "sha1": "6f66ed0ae0b0e0ccd8973387f4638eb53d4766cb",
-      "sha512": "b06180246e407dfd6cb5b8d59fcd82fe1d66837e4957e91ee9e17f8efdd944e96d91e95d03c9b5a6308ecfbe995e2ae9ba92c1d3af58e6819cf9703fe248b478",
-      "size": 383179,
-      "url": "https://github.com/Pokereport-Minecraft/luna-eternal-pack/releases/download/pack-assets-0.5.4/PokeReport-PC-Lunar-1.21.1-1.0.0.jar",
+      "sha1": "f5e14cd8bd06405138ce758570fa40722ecec8fc",
+      "sha512": "9be51ecc65e244075af847cd958cbd72a1840b2d5c6472ab6813eb9a67cbe0fe38811f1898d831797cdd3b399eff51a9146608d9b418e44b5318641bb83cb4ee",
+      "size": 382369,
+      "url": "https://github.com/Pokereport-Minecraft/luna-eternal-pack/releases/download/pack-assets-0.5.5/PokeReport-PC-Lunar-1.21.1-1.0.0.jar",
       "urls": [
-        "https://github.com/Pokereport-Minecraft/luna-eternal-pack/releases/download/pack-assets-0.5.4/PokeReport-PC-Lunar-1.21.1-1.0.0.jar"
+        "https://github.com/Pokereport-Minecraft/luna-eternal-pack/releases/download/pack-assets-0.5.5/PokeReport-PC-Lunar-1.21.1-1.0.0.jar"
       ]
     }
   ],
