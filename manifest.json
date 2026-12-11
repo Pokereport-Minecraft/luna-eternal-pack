@@ -1,5 +1,5 @@
 {
-  "packVersion": "0.5.3",
+  "packVersion": "0.5.4",
   "minecraft": "1.21.1",
   "fabricLoader": "0.19.5",
   "server": {
@@ -1496,12 +1496,12 @@
     },
     {
       "path": "mods/lunaeternal-0.1.0.jar",
-      "sha1": "9b0acc5056a34f87d9203185f77fed9bd046b7bf",
-      "sha512": "04e23ab2da7e353d8c94e7fb3d8cd73b640645ab319f8899957a4ab4611b9d0023e303c8b8d8c0ad05d3736620dee5dc69f1ed32aa92c2b368e31e4eb86e7021",
-      "size": 354094060,
-      "url": "https://github.com/Pokereport-Minecraft/luna-eternal-pack/releases/download/pack-assets-0.5.1/lunaeternal-0.1.0.jar",
+      "sha1": "5a739216c6aa5def5eafed40216343c6ca140a26",
+      "sha512": "14bf0e3ff938b7b4aa740cf818f2974bbfacd0f01e1382d23de717b81a7e575b56d9843b877e7bd28a80f4cb5159ecb56fd2337b49cd3850d722ac750947c7ad",
+      "size": 354180402,
+      "url": "https://github.com/Pokereport-Minecraft/luna-eternal-pack/releases/download/pack-assets-0.5.4/lunaeternal-0.1.0.jar",
       "urls": [
-        "https://github.com/Pokereport-Minecraft/luna-eternal-pack/releases/download/pack-assets-0.5.1/lunaeternal-0.1.0.jar"
+        "https://github.com/Pokereport-Minecraft/luna-eternal-pack/releases/download/pack-assets-0.5.4/lunaeternal-0.1.0.jar"
       ]
     },
     {
@@ -1773,6 +1773,16 @@
         "https://cdn.modrinth.com/data/vPaHlT2U/versions/ZNXAMRW4/JustExpressions_v1.2.1.zip"
       ],
       "once": true
+    },
+    {
+      "path": "mods/PokeReport-PC-Lunar-1.21.1-1.0.0.jar",
+      "sha1": "6f66ed0ae0b0e0ccd8973387f4638eb53d4766cb",
+      "sha512": "b06180246e407dfd6cb5b8d59fcd82fe1d66837e4957e91ee9e17f8efdd944e96d91e95d03c9b5a6308ecfbe995e2ae9ba92c1d3af58e6819cf9703fe248b478",
+      "size": 383179,
+      "url": "https://github.com/Pokereport-Minecraft/luna-eternal-pack/releases/download/pack-assets-0.5.4/PokeReport-PC-Lunar-1.21.1-1.0.0.jar",
+      "urls": [
+        "https://github.com/Pokereport-Minecraft/luna-eternal-pack/releases/download/pack-assets-0.5.4/PokeReport-PC-Lunar-1.21.1-1.0.0.jar"
+      ]
     }
   ],
   "release_status": "stable"
