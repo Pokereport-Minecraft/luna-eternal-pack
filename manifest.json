@@ -1,5 +1,5 @@
 {
-  "packVersion": "0.5.7",
+  "packVersion": "0.5.8",
   "minecraft": "1.21.1",
   "fabricLoader": "0.19.5",
   "server": {
@@ -1786,12 +1786,12 @@
     },
     {
       "path": "mods/pokereport-pokeroyale-0.1.0.jar",
-      "sha1": "db15c903964fb647cd64671bb85d05289a4eeb0f",
-      "sha512": "160dce520b75200e99e1caa86d35d9ae5d15cbc8ca5f2b82dbcebf2716461204e26ce2fbaf099cc2228c52d22b7994d13885684c6ee7ffa3279b8332d1facbc9",
-      "size": 378829,
-      "url": "https://github.com/Pokereport-Minecraft/luna-eternal-pack/releases/download/pack-assets-0.5.7/pokereport-pokeroyale-0.1.0.jar",
+      "sha1": "64bc88abe0c84f5875c949d678faac858657828f",
+      "sha512": "2e8111fa8efce18b6b784fabf707efaa400e3e5c538402b232c7d99055a07cc2b3c1de180ae793466145041ff83a5d7fb96197b844622469543b7057b4b74e70",
+      "size": 384512,
+      "url": "https://github.com/Pokereport-Minecraft/luna-eternal-pack/releases/download/pack-assets-0.5.8/pokereport-pokeroyale-0.1.0.jar",
       "urls": [
-        "https://github.com/Pokereport-Minecraft/luna-eternal-pack/releases/download/pack-assets-0.5.7/pokereport-pokeroyale-0.1.0.jar"
+        "https://github.com/Pokereport-Minecraft/luna-eternal-pack/releases/download/pack-assets-0.5.8/pokereport-pokeroyale-0.1.0.jar"
       ]
     }
   ],
