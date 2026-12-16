@@ -1,5 +1,5 @@
 {
-  "packVersion": "0.5.8",
+  "packVersion": "0.5.9",
   "minecraft": "1.21.1",
   "fabricLoader": "0.19.5",
   "server": {
@@ -1496,12 +1496,12 @@
     },
     {
       "path": "mods/lunaeternal-0.1.0.jar",
-      "sha1": "5a739216c6aa5def5eafed40216343c6ca140a26",
-      "sha512": "14bf0e3ff938b7b4aa740cf818f2974bbfacd0f01e1382d23de717b81a7e575b56d9843b877e7bd28a80f4cb5159ecb56fd2337b49cd3850d722ac750947c7ad",
-      "size": 354180402,
-      "url": "https://github.com/Pokereport-Minecraft/luna-eternal-pack/releases/download/pack-assets-0.5.4/lunaeternal-0.1.0.jar",
+      "sha1": "317389585b024c6ced2206800d82e715a484fa5e",
+      "sha512": "8aa9eea27ac9c31702cd15c01fa273ad9fb778354b648238437dc8f767f8e3250654ee62df3df17ceb08906bab639bf102957b028f87c7ab64312052af715dcf",
+      "size": 354447980,
+      "url": "https://github.com/Pokereport-Minecraft/luna-eternal-pack/releases/download/pack-assets-0.5.9/lunaeternal-0.1.0.jar",
       "urls": [
-        "https://github.com/Pokereport-Minecraft/luna-eternal-pack/releases/download/pack-assets-0.5.4/lunaeternal-0.1.0.jar"
+        "https://github.com/Pokereport-Minecraft/luna-eternal-pack/releases/download/pack-assets-0.5.9/lunaeternal-0.1.0.jar"
       ]
     },
     {
@@ -1664,11 +1664,11 @@
     },
     {
       "path": "mods/pokereport-pokegames-0.1.0.jar",
-      "sha1": "4408b7195e5d42907b09741cb356e6311c5e4046",
-      "size": 16220143,
-      "url": "https://github.com/Pokereport-Minecraft/luna-eternal-pack/releases/download/pack-assets-0.5.6/pokereport-pokegames-0.1.0.jar",
+      "sha1": "0bd4230fedecdcec49c48c55db06a35cab71fb46",
+      "size": 18916179,
+      "url": "https://github.com/Pokereport-Minecraft/luna-eternal-pack/releases/download/pack-assets-0.5.9/pokereport-pokegames-0.1.0.jar",
       "urls": [
-        "https://github.com/Pokereport-Minecraft/luna-eternal-pack/releases/download/pack-assets-0.5.6/pokereport-pokegames-0.1.0.jar"
+        "https://github.com/Pokereport-Minecraft/luna-eternal-pack/releases/download/pack-assets-0.5.9/pokereport-pokegames-0.1.0.jar"
       ]
     },
     {
