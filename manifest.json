@@ -1,5 +1,5 @@
 {
-  "packVersion": "0.5.9",
+  "packVersion": "0.6.0",
   "minecraft": "1.21.1",
   "fabricLoader": "0.19.5",
   "server": {
@@ -264,15 +264,6 @@
       ]
     },
     {
-      "path": "mods/sophisticatedcore-1.21.1-1.2.9.21.168.jar",
-      "sha1": "43a95dfa338a2a6ba3ea33a5efa0ac040331e50c",
-      "size": 2996065,
-      "url": "https://cdn.modrinth.com/data/9jxwkYQL/versions/ZLVrtF0Q/sophisticatedcore-1.21.1-1.2.9.21.168.jar",
-      "urls": [
-        "https://cdn.modrinth.com/data/9jxwkYQL/versions/ZLVrtF0Q/sophisticatedcore-1.21.1-1.2.9.21.168.jar"
-      ]
-    },
-    {
       "path": "mods/sodium-fabric-0.8.13+mc1.21.1.jar",
       "sha1": "003c114c85ca88ef3362e018deb6aca0c682d6a1",
       "size": 1574609,
@@ -453,16 +444,6 @@
       "url": "https://cdn.modrinth.com/data/rOUBggPv/versions/ImY2F2fz/supermartijn642corelib-1.1.25-fabric-mc1.21.jar",
       "urls": [
         "https://cdn.modrinth.com/data/rOUBggPv/versions/ImY2F2fz/supermartijn642corelib-1.1.25-fabric-mc1.21.jar"
-      ]
-    },
-    {
-      "path": "resourcepacks/Comforts Modernized.zip",
-      "sha1": "34cc0542c57aedc727ea5d3cf8947a14904caa3c",
-      "size": 72956,
-      "url": "https://cdn.modrinth.com/data/BJoffwm5/versions/uFrHNRj0/Comforts%20Modernized%20-%20V1.1.zip",
-      "once": true,
-      "urls": [
-        "https://cdn.modrinth.com/data/BJoffwm5/versions/uFrHNRj0/Comforts%20Modernized%20-%20V1.1.zip"
       ]
     },
     {
@@ -980,15 +961,6 @@
       ]
     },
     {
-      "path": "mods/comforts-fabric-9.0.5+1.21.1.jar",
-      "sha1": "e47d6c2f0213abed8865dfa51ee05dea86c1baa9",
-      "size": 914494,
-      "url": "https://cdn.modrinth.com/data/SaCpeal4/versions/LUPOTXbk/comforts-fabric-9.0.5%2B1.21.1.jar",
-      "urls": [
-        "https://cdn.modrinth.com/data/SaCpeal4/versions/LUPOTXbk/comforts-fabric-9.0.5%2B1.21.1.jar"
-      ]
-    },
-    {
       "path": "mods/Iceberg-1.21.1-fabric-1.3.2.jar",
       "sha1": "170e30bf93ccba6d80dd481eedddae16cb549d29",
       "size": 413302,
@@ -1166,18 +1138,6 @@
       ]
     },
     {
-      "path": "mods/effortless-1.21.1-3.4.0.jar",
-      "sha1": "fd60c4a0b8c0d2da7e0897644dbc157db19bb54f",
-      "size": 2054108,
-      "url": "https://cdn.modrinth.com/data/EF68hjiy/versions/ngJJMR0I/effortless-1.21.1-3.4.0.jar",
-      "profiles": [
-        "constructor"
-      ],
-      "urls": [
-        "https://cdn.modrinth.com/data/EF68hjiy/versions/ngJJMR0I/effortless-1.21.1-3.4.0.jar"
-      ]
-    },
-    {
       "path": "shaderpacks/ComplementaryUnbound_r5.9.3.zip",
       "sha1": "2ee08300e1d6f039e63eae8484dddf57b3aaaf67",
       "size": 553400,
@@ -1266,16 +1226,6 @@
       ]
     },
     {
-      "path": "config/cobblemon-cards.json",
-      "sha1": "2266d59eb4635eeadef399687559748567080c92",
-      "size": 253,
-      "url": "https://github.com/Pokereport-Minecraft/luna-eternal-pack/releases/download/pack-assets/cobblemon-cards-2266d59eb4.json",
-      "managed": true,
-      "urls": [
-        "https://github.com/Pokereport-Minecraft/luna-eternal-pack/releases/download/pack-assets/cobblemon-cards-2266d59eb4.json"
-      ]
-    },
-    {
       "path": "mods/sodium-extra-fabric-0.9.4+mc1.21.1.jar",
       "sha1": "628487b330c9589d26cada5c4a51ac457af80a1f",
       "size": 472019,
@@ -1358,15 +1308,6 @@
       ]
     },
     {
-      "path": "mods/cobblemon-cards-1.0.5-luna1.jar",
-      "sha1": "c433518eba980400d5b9913df205b1cce07fd0f4",
-      "size": 23450709,
-      "url": "https://github.com/Pokereport-Minecraft/luna-eternal-pack/releases/download/pack-assets-0.4.68/cobblemon-cards-1.0.5-luna1-c433518eba.jar",
-      "urls": [
-        "https://github.com/Pokereport-Minecraft/luna-eternal-pack/releases/download/pack-assets-0.4.68/cobblemon-cards-1.0.5-luna1-c433518eba.jar"
-      ]
-    },
-    {
       "path": "mods/cobblemon-additions-4.3.0-luna1.jar",
       "sha1": "73366274a3b063f26c29e4a18b5cdf852e757844",
       "size": 605112,
@@ -1409,15 +1350,6 @@
       "url": "https://github.com/Pokereport-Minecraft/luna-eternal-pack/releases/download/pack-assets/pikachu-animated-armor-1.0.0-21e4f3efcc.jar",
       "urls": [
         "https://github.com/Pokereport-Minecraft/luna-eternal-pack/releases/download/pack-assets/pikachu-animated-armor-1.0.0-21e4f3efcc.jar"
-      ]
-    },
-    {
-      "path": "mods/pokereport-spectral-blocks-1.1.0.jar",
-      "sha1": "bef08040d9efcaecd190b4a6e52cb3d1149014f1",
-      "size": 473483,
-      "url": "https://github.com/Pokereport-Minecraft/luna-eternal-pack/releases/download/pack-assets-0.4.32/pokereport-spectral-blocks-1.1.0.jar",
-      "urls": [
-        "https://github.com/Pokereport-Minecraft/luna-eternal-pack/releases/download/pack-assets-0.4.32/pokereport-spectral-blocks-1.1.0.jar"
       ]
     },
     {
@@ -1486,31 +1418,13 @@
       ]
     },
     {
-      "path": "mods/cutscene-api-mc1.21.1-fabric-1.6.6.jar",
-      "sha1": "df8c60b5184b910b33dc1e4236ba14de06551a37",
-      "size": 280910,
-      "url": "https://github.com/Pokereport-Minecraft/luna-eternal-pack/releases/download/pack-assets-0.4.53/cutscene-api-mc1.21.1-fabric-1.6.6.jar",
-      "urls": [
-        "https://github.com/Pokereport-Minecraft/luna-eternal-pack/releases/download/pack-assets-0.4.53/cutscene-api-mc1.21.1-fabric-1.6.6.jar"
-      ]
-    },
-    {
       "path": "mods/lunaeternal-0.1.0.jar",
-      "sha1": "317389585b024c6ced2206800d82e715a484fa5e",
-      "sha512": "8aa9eea27ac9c31702cd15c01fa273ad9fb778354b648238437dc8f767f8e3250654ee62df3df17ceb08906bab639bf102957b028f87c7ab64312052af715dcf",
-      "size": 354447980,
-      "url": "https://github.com/Pokereport-Minecraft/luna-eternal-pack/releases/download/pack-assets-0.5.9/lunaeternal-0.1.0.jar",
+      "sha1": "7c8a9d9b23c2483cecf0cca4e6f8e8b668294741",
+      "sha512": "414bcfee69eaa9f1842d84e2d550d23d629c3175104e7fc4d93e82fe2baee6eb5dea5df6dedf64a05769c26684cb61518d08afd0706d403f7f84dcf80dbe3ebb",
+      "size": 352278311,
+      "url": "https://github.com/Pokereport-Minecraft/luna-eternal-pack/releases/download/pack-assets-0.6.0/lunaeternal-0.1.0.jar",
       "urls": [
-        "https://github.com/Pokereport-Minecraft/luna-eternal-pack/releases/download/pack-assets-0.5.9/lunaeternal-0.1.0.jar"
-      ]
-    },
-    {
-      "path": "mods/pokereport-spectral-mobs-2.7.5-nether-qa.jar",
-      "sha1": "2943d3f7bfa60ca7a5417aad5c5f9f4fd5d1ca4e",
-      "size": 31805511,
-      "url": "https://github.com/Pokereport-Minecraft/luna-eternal-pack/releases/download/pack-assets-0.4.53/pokereport-spectral-mobs-2.7.5-nether-qa.jar",
-      "urls": [
-        "https://github.com/Pokereport-Minecraft/luna-eternal-pack/releases/download/pack-assets-0.4.53/pokereport-spectral-mobs-2.7.5-nether-qa.jar"
+        "https://github.com/Pokereport-Minecraft/luna-eternal-pack/releases/download/pack-assets-0.6.0/lunaeternal-0.1.0.jar"
       ]
     },
     {
