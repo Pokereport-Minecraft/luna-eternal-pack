@@ -1,5 +1,5 @@
 {
-  "packVersion": "0.6.8",
+  "packVersion": "0.6.9",
   "minecraft": "1.21.1",
   "fabricLoader": "0.19.5",
   "server": {
@@ -1811,12 +1811,12 @@
     },
     {
       "path": "mods/cobblemonneoanimation-1.2.0-neo.1.jar",
-      "sha1": "900d5bc7b476595a0375dc8c87c845edd95abf98",
-      "sha512": "8b040993170f42cfb9b2a0e83ba8a4940b8662bfa18784cb14210767066407c344ba92cd2394ca993f410f9955969f13b0a65bac05324a2f74b02cc571f4a285",
-      "size": 29817717,
-      "url": "https://github.com/Pokereport-Minecraft/luna-eternal-pack/releases/download/pack-assets-0.6.8/cobblemonneoanimation-1.2.0-neo.1.jar",
+      "sha1": "25924729301b8d25c02df30a4867661205ceabdd",
+      "sha512": "66a3728569e4bf8d20dbc1dd6a36c092ef5924bcbefc31c9e5ee5b478e83da10152d03b446e75044d77a41697c3fb2fda4ba898f5a811a0219759658c2400cd2",
+      "size": 29812529,
+      "url": "https://github.com/Pokereport-Minecraft/luna-eternal-pack/releases/download/pack-assets-0.6.9/cobblemonneoanimation-1.2.0-neo.1.jar",
       "urls": [
-        "https://github.com/Pokereport-Minecraft/luna-eternal-pack/releases/download/pack-assets-0.6.8/cobblemonneoanimation-1.2.0-neo.1.jar"
+        "https://github.com/Pokereport-Minecraft/luna-eternal-pack/releases/download/pack-assets-0.6.9/cobblemonneoanimation-1.2.0-neo.1.jar"
       ]
     }
   ],
