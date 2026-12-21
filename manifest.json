@@ -1,5 +1,5 @@
 {
-  "packVersion": "0.6.4",
+  "packVersion": "0.6.5",
   "minecraft": "1.21.1",
   "fabricLoader": "0.19.5",
   "server": {
@@ -1159,15 +1159,16 @@
     },
     {
       "path": "config",
-      "sha1": "a13014414d8811506ef0553c2eaf658170cca1b8",
-      "size": 218676,
-      "url": "https://github.com/Pokereport-Minecraft/luna-eternal-pack/releases/download/pack-assets/config-a13014414d.zip",
+      "sha1": "b8d4d0067b656baa33e78cb413aeec6ca6629410",
+      "size": 221838,
+      "url": "https://github.com/Pokereport-Minecraft/luna-eternal-pack/releases/download/pack-assets-0.6.5/config-065.zip",
       "archive": true,
       "keepExisting": true,
       "once": true,
       "urls": [
-        "https://github.com/Pokereport-Minecraft/luna-eternal-pack/releases/download/pack-assets/config-a13014414d.zip"
-      ]
+        "https://github.com/Pokereport-Minecraft/luna-eternal-pack/releases/download/pack-assets-0.6.5/config-065.zip"
+      ],
+      "sha512": "1cbb6933e64ef1418af9bb4d8abae2c0fef3bc1d85f894af7b22fc4d1e35c48ae57516a325fa61829874f88a759b4018c6a7a91feb596b6aca12af8938bd76ca"
     },
     {
       "path": "resourcepacks",
@@ -1457,26 +1458,6 @@
       ]
     },
     {
-      "path": "mods/reactivemusic-fabric-1.3.5+1.21.1.jar",
-      "size": 294710534,
-      "sha1": "24c34c2ce89ff698a978143d3001ed4b25749599",
-      "url": "https://cdn.modrinth.com/data/Bqnfeesx/versions/CdeSdetl/reactivemusic-fabric-1.3.5%2B1.21.1.jar",
-      "urls": [
-        "https://cdn.modrinth.com/data/Bqnfeesx/versions/CdeSdetl/reactivemusic-fabric-1.3.5%2B1.21.1.jar"
-      ],
-      "sha512": "769f1fee926c8aa0c33f0a4030c8e938e9ff317bbde3c5e1258137b2528e215d0696be9ad9482cc8e83830b848766a12fe802527a213c890051006ce809b2f58"
-    },
-    {
-      "path": "resourcepacks/jor'sCobbelemonMuiscPack2.1.zip",
-      "size": 341632899,
-      "sha1": "2689e761e848da9ac858333a728423a30c13b8ea",
-      "url": "https://cdn.modrinth.com/data/8Ly9MKJa/versions/JgH8a30Q/jor%27sCobbelemonMuiscPack2.1.zip",
-      "urls": [
-        "https://cdn.modrinth.com/data/8Ly9MKJa/versions/JgH8a30Q/jor%27sCobbelemonMuiscPack2.1.zip"
-      ],
-      "sha512": "b7f0458bc405b24691695a5c5024b26fe6f2362a6964697de4304e1814d8d10f496d228803ec077996531018ad7a2bed920b33bd0f72298e7a457c657dd1eb3e"
-    },
-    {
       "path": "mods/pokereport-nether-terminal-0.13.0-entrada.jar",
       "size": 80970755,
       "sha1": "1fdf9a583af3cc4335e756f28c548cf1fe1fe8b9",
@@ -1494,16 +1475,6 @@
       "url": "https://github.com/Pokereport-Minecraft/luna-eternal-pack/releases/download/pack-assets-0.4.88/PokeReport-Ho-Oh-1.21.1-shiny-0488.jar",
       "urls": [
         "https://github.com/Pokereport-Minecraft/luna-eternal-pack/releases/download/pack-assets-0.4.88/PokeReport-Ho-Oh-1.21.1-shiny-0488.jar"
-      ]
-    },
-    {
-      "path": "mods/pokereport-regional-music-1.1.0.jar",
-      "sha1": "1aa3934408d1325ff628c40a21b5f649aa8f30dd",
-      "sha512": "0d96fac0bd6fdf93c24c4c64871e9d83654785ecf2e5a0dc57b41473662bae2f538e5672d02f04a7e55bd3cd1a27d50ed1d8a091091b04722b040dbbf5cc3610",
-      "size": 17660,
-      "url": "https://github.com/Pokereport-Minecraft/luna-eternal-pack/releases/download/pack-assets-0.4.88/pokereport-regional-music-1.1.0.jar",
-      "urls": [
-        "https://github.com/Pokereport-Minecraft/luna-eternal-pack/releases/download/pack-assets-0.4.88/pokereport-regional-music-1.1.0.jar"
       ]
     },
     {
@@ -1716,6 +1687,116 @@
       "url": "https://github.com/Pokereport-Minecraft/luna-eternal-pack/releases/download/pack-assets-0.6.4/CobbleMotion-RP-0.6.4.zip",
       "urls": [
         "https://github.com/Pokereport-Minecraft/luna-eternal-pack/releases/download/pack-assets-0.6.4/CobbleMotion-RP-0.6.4.zip"
+      ]
+    },
+    {
+      "path": "resourcepacks/COBBLEVERSE Soundtrack.zip",
+      "sha1": "4ee0d65983ef6c85b2789360f29a3d7055a6154b",
+      "sha512": "7d2c5226705acb30e0de90a05dac5ff92ff4c17ca705041fe08394238d1fae25c901fda1cf26f2eaf8a62c8a7c9ce516f3c20abfd846e2be0c50fc2356d984f3",
+      "size": 179498515,
+      "url": "https://github.com/Pokereport-Minecraft/luna-eternal-pack/releases/download/pack-assets-0.6.5/COBBLEVERSE.Soundtrack.zip",
+      "urls": [
+        "https://github.com/Pokereport-Minecraft/luna-eternal-pack/releases/download/pack-assets-0.6.5/COBBLEVERSE.Soundtrack.zip"
+      ]
+    },
+    {
+      "path": "resourcepacks/PokeReport Music Rules.zip",
+      "sha1": "391d062b06f8acbaa0d56af40f38af86a232b94f",
+      "sha512": "3cee5361025148671acdc0e714417d18bef586cf35404d4f91c0e082233064cb4ef5e34df7af7128fdc26096f4d51ea93a29e764bb0e75861436e0024f4bcfcd",
+      "size": 5380,
+      "url": "https://github.com/Pokereport-Minecraft/luna-eternal-pack/releases/download/pack-assets-0.6.5/PokeReport.Music.Rules.zip",
+      "urls": [
+        "https://github.com/Pokereport-Minecraft/luna-eternal-pack/releases/download/pack-assets-0.6.5/PokeReport.Music.Rules.zip"
+      ]
+    },
+    {
+      "path": "mods/pokereport-audio-compat-1.0.0.jar",
+      "sha1": "02e0f6d87fd74e16f2dbcbaf07e971b1c8e3e744",
+      "sha512": "c3d2eba107359e15ccc7f23d99dc1f43398f330ffb17253e52b297faa06b3b7b3f904a9bd4a28fc63298f90578da1cadd5e46c07e2a123e089370c63b8edce7e",
+      "size": 5175,
+      "url": "https://github.com/Pokereport-Minecraft/luna-eternal-pack/releases/download/pack-assets-0.6.5/pokereport-audio-compat-1.0.0.jar",
+      "urls": [
+        "https://github.com/Pokereport-Minecraft/luna-eternal-pack/releases/download/pack-assets-0.6.5/pokereport-audio-compat-1.0.0.jar"
+      ]
+    },
+    {
+      "path": "config/resourcepackoverrides.json",
+      "sha1": "9d547c8c69a314f042eb2dfc819f0c226a8e1d93",
+      "sha512": "49b0def3927ac8e8e4496cbb68cb00a84512e2498e4030cd4e008e8b16a6bd361fbca7436f483947ed1df9ae77d0d4dcea93fe6dd3f11f0e0bca61333a76d21c",
+      "size": 13863,
+      "url": "https://github.com/Pokereport-Minecraft/luna-eternal-pack/releases/download/pack-assets-0.6.5/resourcepackoverrides-065.json",
+      "urls": [
+        "https://github.com/Pokereport-Minecraft/luna-eternal-pack/releases/download/pack-assets-0.6.5/resourcepackoverrides-065.json"
+      ]
+    },
+    {
+      "path": "config/infinite-music-options.json",
+      "sha1": "86cd62e6f77ad8e97de3747a104d907c60c997c4",
+      "sha512": "64bc3d774893d4ab2f65eddfc44e661093f06a7f74b919e3a2bf74979818060c8863005508e76db15a2715168fd1651043e2947e8016cdc6f1d176e2af187664",
+      "size": 527,
+      "url": "https://github.com/Pokereport-Minecraft/luna-eternal-pack/releases/download/pack-assets-0.6.5/infinite-music-options-065.json",
+      "urls": [
+        "https://github.com/Pokereport-Minecraft/luna-eternal-pack/releases/download/pack-assets-0.6.5/infinite-music-options-065.json"
+      ]
+    },
+    {
+      "path": "config/musicnotification.json",
+      "sha1": "f2f95cc1ddc16be67f59ee165c3b37abfbd2f826",
+      "sha512": "1553dcb4eb6a4be6fca260e38776de9c76c5a36d44c59c07ac45f198a89011cf6ded31d7d9e9e767e1313fbc531d44fd793fb8fa806c9456dfbf7e4eaba5b871",
+      "size": 705,
+      "url": "https://github.com/Pokereport-Minecraft/luna-eternal-pack/releases/download/pack-assets-0.6.5/musicnotification-065.json",
+      "urls": [
+        "https://github.com/Pokereport-Minecraft/luna-eternal-pack/releases/download/pack-assets-0.6.5/musicnotification-065.json"
+      ]
+    },
+    {
+      "path": "config/defaultoptions/options.txt",
+      "sha1": "ce79a91b4ecbce92ba0ec21ec7ff5014973672e6",
+      "sha512": "ac0792c8af1ff7c56326e90b4724218a3a156dc8663b01579fa46f4eb6339d0e8be218008c405a5746c689047b358dfe2a1374c9f7de462b72cff164abd000aa",
+      "size": 1695,
+      "url": "https://github.com/Pokereport-Minecraft/luna-eternal-pack/releases/download/pack-assets-0.6.5/defaultoptions-065.txt",
+      "urls": [
+        "https://github.com/Pokereport-Minecraft/luna-eternal-pack/releases/download/pack-assets-0.6.5/defaultoptions-065.txt"
+      ]
+    },
+    {
+      "path": "config/defaultoptions/extra/options.txt",
+      "sha1": "58e5fc5a3e36abc0119e16a842d4b1ff3ff2cf5f",
+      "sha512": "5fd58b5e9f182582acec78482fc9a88e980956ff965a8e37862abfc1a3cff329cd16c6c83baf44e1438811440b4de60afdbdcbd7b4710910ae5b688486707f83",
+      "size": 10367,
+      "url": "https://github.com/Pokereport-Minecraft/luna-eternal-pack/releases/download/pack-assets-0.6.5/defaultoptions-extra-065.txt",
+      "urls": [
+        "https://github.com/Pokereport-Minecraft/luna-eternal-pack/releases/download/pack-assets-0.6.5/defaultoptions-extra-065.txt"
+      ]
+    },
+    {
+      "path": "mods/infinite-music-0.4.6.jar",
+      "sha1": "72ac27231cd80aab7ea509da6694c3696dc4c96a",
+      "sha512": "b5281b32b1d2eb9c3144bff6bd9957cb718cd5474ca2ed0f1b1712cac247c0c456335c6d169820fdb27515167e876c703b58d740f6c84802de8e5b3eb5f7040e",
+      "size": 45913,
+      "url": "https://cdn.modrinth.com/data/OJLdOa8k/versions/cIfcDLaq/infinite-music-0.4.6.jar",
+      "urls": [
+        "https://cdn.modrinth.com/data/OJLdOa8k/versions/cIfcDLaq/infinite-music-0.4.6.jar"
+      ]
+    },
+    {
+      "path": "mods/musicnotification-fabric-3.4.0+mc1.21.1.jar",
+      "sha1": "eae3db62ef37bb2435b2f3ce0768f6b4d0671a64",
+      "sha512": "dd5c8874e6c5abf5ba898bf8c4759847ab29d8e4ba78930be10e74f95384bd272bb147dabb5a5c76a6812789e594d2aed8672f2bd9e2184ae3f604b31ca9f3b9",
+      "size": 183913,
+      "url": "https://cdn.modrinth.com/data/A4YQgwzz/versions/DN5i43CB/musicnotification-fabric-3.4.0%2Bmc1.21.1.jar",
+      "urls": [
+        "https://cdn.modrinth.com/data/A4YQgwzz/versions/DN5i43CB/musicnotification-fabric-3.4.0%2Bmc1.21.1.jar"
+      ]
+    },
+    {
+      "path": "mods/melody_fabric_1.0.10_MC_1.21.jar",
+      "sha1": "5624eea73f251c70a9489192d326f9b4aab3b13c",
+      "sha512": "a7e13e66d3d406b26ee7e5394ae84653d1b9a4f1e4151a2f925fb07869576d6a3b419ba5702bd1ff5bad91054a66f5071720e17f85e1579e8e4f83664bc3dc5e",
+      "size": 188035,
+      "url": "https://cdn.modrinth.com/data/CVT4pFB2/versions/OqxSeb4n/melody_fabric_1.0.10_MC_1.21.jar",
+      "urls": [
+        "https://cdn.modrinth.com/data/CVT4pFB2/versions/OqxSeb4n/melody_fabric_1.0.10_MC_1.21.jar"
       ]
     }
   ],

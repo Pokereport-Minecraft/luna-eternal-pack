@@ -19,8 +19,6 @@
     "file/Cobblemon Interface.zip",
     "file/Cobblemon Interface Modded.zip",
     "file/PokeDiscs.zip",
-    "file/Original Pokemon Battle Music.zip",
-    "file/JigglyRadio.zip",
     "file/Fresh Animations.zip",
     "file/Fresh Moves.zip",
     "file/Fresh Icons.zip",
@@ -46,9 +44,11 @@
     "file/Pokemans RP.zip",
     "file/CobbleMotion RP.zip",
     "file/E19 Cobblemon Minimap Icons.zip",
-    "file/COBBLEVERSE Soundtrack.zip",
     "file/COBBLEVERSE RCTmod RP.zip",
-    "file/COBBLEVERSE RP.zip"
+    "file/COBBLEVERSE RP.zip",
+    "file/Original Pokemon Battle Music.zip",
+    "file/COBBLEVERSE Soundtrack.zip",
+    "file/PokeReport Music Rules.zip"
   ],
   "pack_overrides": {
     "file/COBBLEVERSE RP.zip": {
@@ -62,7 +62,9 @@
     },
     "file/COBBLEVERSE Soundtrack.zip": {
       "title": "\"§e§lCOBBLEVERSE Soundtrack\"",
-      "description": "\"§a✔ Custom Background Music\n§f© §3Pokestir & Zame\""
+      "description": "\"§a✔ Custom Background Music\n§f© §3Pokestir & Zame\"",
+      "required": true,
+      "force_compatible": true
     },
     "file/E19 Cobblemon Minimap Icons.zip": {
       "title": "\"§e§lE19 - Minimap Icons\"",
@@ -171,14 +173,11 @@
       "description": "\"§a✔ Dynamic Animated Entities\n§f© §3FreshLX\"",
       "force_compatible": true
     },
-    "file/JigglyRadio.zip": {
-      "title": "\"§e§lJigglyRadio\"",
-      "description": "\"§a✔ Pokémon Soundpack\n§f© §3Swordsman69x\""
-    },
     "file/Original Pokemon Battle Music.zip": {
       "title": "\"§e§lPokémon Battle Music\"",
       "description": "\"§a✔ Gen 1-9 Battle Tracks\n§f© §3RealDunkin\"",
-      "force_compatible": true
+      "force_compatible": true,
+      "required": true
     },
     "file/PokeDiscs.zip": {
       "title": "\"§e§lPoké Discs\"",
@@ -264,7 +263,6 @@
       "title": "\"§e§lProgrammer Art\"",
       "hidden": true
     },
-    
     "file/z DO NOT ENABLE z [ATM x MSD - Credits Only].zip": {
       "title": "\"§4✖ §c§lDO NOT ENABLE\"",
       "description": "\"§fCredits: §6§lATM x MSD\n§f© §3Lvnatic\"",
@@ -320,7 +318,7 @@
       "title": "\"§4✖ §c§lDO NOT ENABLE\"",
       "description": "\"§fCredits: §6§lGlitchDex\n§f© §3Glitch Ratt\"",
       "hidden": true
-    },    
+    },
     "file/z DO NOT ENABLE z [MundialMons - Credits Only].zip": {
       "title": "\"§4✖ §c§lDO NOT ENABLE\"",
       "description": "\"§fCredits: §6§lMundialMons\n§f© §3AlexioCraft\"",
@@ -346,6 +344,12 @@
     },
     "vanillabackport:freshly_animated_legacy": {
       "hidden": true
+    },
+    "file/PokeReport Music Rules.zip": {
+      "required": true,
+      "force_compatible": true,
+      "default_position": "TOP",
+      "fixed_position": true
     }
   },
   "default_overrides": {
