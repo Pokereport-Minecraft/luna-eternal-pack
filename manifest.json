@@ -1,5 +1,5 @@
 {
-  "packVersion": "0.6.6",
+  "packVersion": "0.6.7",
   "minecraft": "1.21.1",
   "fabricLoader": "0.19.5",
   "server": {
@@ -1797,6 +1797,16 @@
       "url": "https://cdn.modrinth.com/data/CVT4pFB2/versions/OqxSeb4n/melody_fabric_1.0.10_MC_1.21.jar",
       "urls": [
         "https://cdn.modrinth.com/data/CVT4pFB2/versions/OqxSeb4n/melody_fabric_1.0.10_MC_1.21.jar"
+      ]
+    },
+    {
+      "path": "mods/pokereport-legendary-render-optimizer-1.0.0.jar",
+      "sha1": "0a588fd7b30935a7056c3d018701281d3008abef",
+      "sha512": "312da007486925141525f4ccecc45676c94f321c10a8071f1832f630800899ec98a2c2aea9fa105f9bdb79f8e401baf12a10bbcfaf7500004cb53d95fb2ebeb0",
+      "size": 5008,
+      "url": "https://github.com/Pokereport-Minecraft/luna-eternal-pack/releases/download/pack-assets-0.6.7/pokereport-legendary-render-optimizer-1.0.0.jar",
+      "urls": [
+        "https://github.com/Pokereport-Minecraft/luna-eternal-pack/releases/download/pack-assets-0.6.7/pokereport-legendary-render-optimizer-1.0.0.jar"
       ]
     }
   ],
