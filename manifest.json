@@ -1,5 +1,5 @@
 {
-  "packVersion": "0.6.3",
+  "packVersion": "0.6.4",
   "minecraft": "1.21.1",
   "fabricLoader": "0.19.5",
   "server": {
@@ -1419,12 +1419,12 @@
     },
     {
       "path": "mods/lunaeternal-0.1.0.jar",
-      "sha1": "63a1ac369483b4a057b77b82b478b7c7fa498bfb",
-      "sha512": "d6a10b8d8aa0330430744f5eac6eda3ff1c88ea190be11943118659bf6c8afc224211cbf4d2d21982cc0ba28a3a24e5cae5f3f66f80058cd05d2d6c86c94c766",
-      "size": 352396791,
-      "url": "https://github.com/Pokereport-Minecraft/luna-eternal-pack/releases/download/pack-assets-0.6.3/lunaeternal-0.1.0.jar",
+      "sha1": "c2e587ff9fe2c74f2b44e26f5b7c4a99bda52625",
+      "sha512": "051051670c4707dfbad796b610c60e37e15044548003213acf2082861dab172141a0812ab6a65996c47facb3b10525679527ec05a1e09c4ed9fb8d2f35c2ba2e",
+      "size": 352399014,
+      "url": "https://github.com/Pokereport-Minecraft/luna-eternal-pack/releases/download/pack-assets-0.6.4/lunaeternal-0.1.0.jar",
       "urls": [
-        "https://github.com/Pokereport-Minecraft/luna-eternal-pack/releases/download/pack-assets-0.6.3/lunaeternal-0.1.0.jar"
+        "https://github.com/Pokereport-Minecraft/luna-eternal-pack/releases/download/pack-assets-0.6.4/lunaeternal-0.1.0.jar"
       ]
     },
     {
@@ -1706,6 +1706,16 @@
       "url": "https://github.com/Pokereport-Minecraft/luna-eternal-pack/releases/download/pack-assets-0.5.8/pokereport-pokeroyale-0.1.0.jar",
       "urls": [
         "https://github.com/Pokereport-Minecraft/luna-eternal-pack/releases/download/pack-assets-0.5.8/pokereport-pokeroyale-0.1.0.jar"
+      ]
+    },
+    {
+      "path": "resourcepacks/CobbleMotion RP.zip",
+      "sha1": "2976ed1a40554823e0940d455a9c6d821a191f40",
+      "sha512": "5983baeded34d624232df0074b80a6a3dac87b85780f8669778614b8368dce5654a90554698dfa5da9d4856926d17785e4647e42c7669ec5e749c6c34eb58bc9",
+      "size": 2730840,
+      "url": "https://github.com/Pokereport-Minecraft/luna-eternal-pack/releases/download/pack-assets-0.6.4/CobbleMotion-RP-0.6.4.zip",
+      "urls": [
+        "https://github.com/Pokereport-Minecraft/luna-eternal-pack/releases/download/pack-assets-0.6.4/CobbleMotion-RP-0.6.4.zip"
       ]
     }
   ],
