@@ -1,5 +1,5 @@
 {
-  "packVersion": "0.6.5",
+  "packVersion": "0.6.6",
   "minecraft": "1.21.1",
   "fabricLoader": "0.19.5",
   "server": {
@@ -1469,12 +1469,12 @@
     },
     {
       "path": "mods/PokeReport-Ho-Oh-1.21.1-shiny.jar",
-      "sha1": "d25ccccefccd5a4d4161af23e974f77b8de1cd9b",
-      "sha512": "af078bccd8febda30127d6be6a8242008611df7b47141d5e48f849d8ea80328b3135575e228c47582fcb8c1ee50917e6f2b25c2080b6c56011e5f75acfba008f",
-      "size": 965940,
-      "url": "https://github.com/Pokereport-Minecraft/luna-eternal-pack/releases/download/pack-assets-0.4.88/PokeReport-Ho-Oh-1.21.1-shiny-0488.jar",
+      "sha1": "a4a9fe68c3f7a1cc7879c9983056557c5687fcea",
+      "sha512": "212e2ae1af2ea15587f271be287106b46f1c57a4dd1ee7bf632e0d374c6c5bb103a6a8b357f42953f83eb1de2bfa14395be195f05f3b11785eaf56264b2f0185",
+      "size": 804380,
+      "url": "https://github.com/Pokereport-Minecraft/luna-eternal-pack/releases/download/pack-assets-0.6.6/PokeReport-Ho-Oh-1.21.1-shiny.jar",
       "urls": [
-        "https://github.com/Pokereport-Minecraft/luna-eternal-pack/releases/download/pack-assets-0.4.88/PokeReport-Ho-Oh-1.21.1-shiny-0488.jar"
+        "https://github.com/Pokereport-Minecraft/luna-eternal-pack/releases/download/pack-assets-0.6.6/PokeReport-Ho-Oh-1.21.1-shiny.jar"
       ]
     },
     {
