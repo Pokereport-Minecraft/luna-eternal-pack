@@ -1,5 +1,5 @@
 {
-  "packVersion": "0.6.12",
+  "packVersion": "0.6.13",
   "minecraft": "1.21.1",
   "fabricLoader": "0.19.5",
   "server": {
@@ -1520,12 +1520,12 @@
     },
     {
       "path": "config/defaultoptions/keybindings.txt",
-      "size": 6163,
-      "sha1": "db6036f5498d14a2ad6eaf01fb031186bc8bd003",
-      "sha512": "134acf41e6207e8a741e18be671d3a6f1b9014d415a00c97ebbc75d3fac70037531ff5fdd2d9944dc0b99d2202792f6ade6f7f68123778aed477cc338557f78f",
-      "url": "https://github.com/Pokereport-Minecraft/luna-eternal-pack/releases/download/pack-assets-0.4.84/default-keybindings-0.4.84.txt",
+      "size": 6209,
+      "sha1": "7db4b6b37649ca08dfb7bc73adc5645f4c3487bd",
+      "sha512": "99db1e02600564c8edf996fa73a2f901f681a0b17b48850d7bd9593a991dea895b68f4755425edd06473cd7e1e1be1aee6614c3cdc0000cb6f53aeaab4fd927b",
+      "url": "https://github.com/Pokereport-Minecraft/luna-eternal-pack/releases/download/pack-assets-0.6.13/default-keybindings-0.6.13.txt",
       "urls": [
-        "https://github.com/Pokereport-Minecraft/luna-eternal-pack/releases/download/pack-assets-0.4.84/default-keybindings-0.4.84.txt"
+        "https://github.com/Pokereport-Minecraft/luna-eternal-pack/releases/download/pack-assets-0.6.13/default-keybindings-0.6.13.txt"
       ]
     },
     {
@@ -1818,6 +1818,27 @@
       "urls": [
         "https://github.com/Pokereport-Minecraft/luna-eternal-pack/releases/download/pack-assets-0.6.11/cobblemonneoanimation-1.2.0-neo.1.jar"
       ]
+    },
+    {
+      "path": "mods/emotecraft-for-MC1.21.1-2.4.12-fabric-pokereport.2.jar",
+      "sha1": "0789e55c2339f6a1a82880f0e19e1730d9aa2218",
+      "sha512": "7f8a5f361e4a947b8be6d71f090462d6f3e1c882cecc7f78ddc3d5a1e2c4d4b4e5a5d91eff0603af067a388bb81fd48e4d5f8c0d3c6ffc400f5bd4dbeb25f33d",
+      "size": 857646,
+      "url": "https://github.com/Pokereport-Minecraft/luna-eternal-pack/releases/download/pack-assets-0.6.13/emotecraft-for-MC1.21.1-2.4.12-fabric-pokereport.2.jar",
+      "urls": [
+        "https://github.com/Pokereport-Minecraft/luna-eternal-pack/releases/download/pack-assets-0.6.13/emotecraft-for-MC1.21.1-2.4.12-fabric-pokereport.2.jar"
+      ]
+    },
+    {
+      "path": "config/emotecraft.json",
+      "sha1": "5d2001024f9bee5464c77e1dda0ec532cde7d975",
+      "sha512": "59fe399dfbd4e510034d73ae9c97db6069e9230abded60509a13f81d1cde464c5336d790acd532f0dd37693a7cfed7d3fb6d5d95392327f268f4a738e2f85378",
+      "size": 1520,
+      "url": "https://github.com/Pokereport-Minecraft/luna-eternal-pack/releases/download/pack-assets-0.6.13/player-defaults-5d2001024f-emotecraft.json",
+      "urls": [
+        "https://github.com/Pokereport-Minecraft/luna-eternal-pack/releases/download/pack-assets-0.6.13/player-defaults-5d2001024f-emotecraft.json"
+      ],
+      "once": true
     }
   ],
   "release_status": "stable"
