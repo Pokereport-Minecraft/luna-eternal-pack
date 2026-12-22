@@ -1,5 +1,5 @@
 {
-  "packVersion": "0.6.13",
+  "packVersion": "0.6.14",
   "minecraft": "1.21.1",
   "fabricLoader": "0.19.5",
   "server": {
@@ -1837,6 +1837,47 @@
       "url": "https://github.com/Pokereport-Minecraft/luna-eternal-pack/releases/download/pack-assets-0.6.13/player-defaults-5d2001024f-emotecraft.json",
       "urls": [
         "https://github.com/Pokereport-Minecraft/luna-eternal-pack/releases/download/pack-assets-0.6.13/player-defaults-5d2001024f-emotecraft.json"
+      ],
+      "once": true
+    },
+    {
+      "path": "mods/BattleCam-2.0.0-1.8.jar",
+      "sha1": "2a9f3299460616f2e7040554fe2b7aa443a42a56",
+      "sha512": "61d1f7407bd97ee57004525a463fa7ede6015a2b6ae8e7f71072e4d48800f385a9382172d2b2b603f692d3133798e43b7c2f5ba225a53495d58468cb9e428877",
+      "size": 109052,
+      "url": "https://cdn.modrinth.com/data/MpFeVYoR/versions/R5sI3yFR/BattleCam-2.0.0-1.8.jar",
+      "urls": [
+        "https://cdn.modrinth.com/data/MpFeVYoR/versions/R5sI3yFR/BattleCam-2.0.0-1.8.jar"
+      ]
+    },
+    {
+      "path": "mods/pokemon-fly-transitions-fabric-2.2.1.jar",
+      "sha1": "ab9684e13cfdb9e700dc5f2c657944cf9921ee5d",
+      "sha512": "71222e68af8fdc28d9606544f14b13a8d4deb42346e7356d56e323ed8b2ab9d2836609c1e8aea3c8a58b1b7fc4b02bb3ab100c418a19f26b01ed0268b9128876",
+      "size": 431459,
+      "url": "https://cdn.modrinth.com/data/wAMnR5GO/versions/1hv2CTAi/pokemon-fly-transitions-fabric-2.2.1.jar",
+      "urls": [
+        "https://cdn.modrinth.com/data/wAMnR5GO/versions/1hv2CTAi/pokemon-fly-transitions-fabric-2.2.1.jar"
+      ]
+    },
+    {
+      "path": "mods/cobblemon-dynamax-unleashed-fabric-mc1.21.1-1.2.6.jar",
+      "sha1": "a65b1cc47af1d9cf2cd83c976f473207af9600c7",
+      "sha512": "85bc0519eec479d3920cc4142ea175d1e096c08e04651f63b1667426f890839b0999a045328490c081d6dbf92b9b67d3623be51a47fb3c4246206cedb21eded9",
+      "size": 128909,
+      "url": "https://github.com/Pokereport-Minecraft/luna-eternal-pack/releases/download/pack-assets-0.6.14/cobblemon-dynamax-unleashed-fabric-mc1.21.1-1.2.6.jar",
+      "urls": [
+        "https://github.com/Pokereport-Minecraft/luna-eternal-pack/releases/download/pack-assets-0.6.14/cobblemon-dynamax-unleashed-fabric-mc1.21.1-1.2.6.jar"
+      ]
+    },
+    {
+      "path": "config/battlecam.json",
+      "sha1": "4692cd8c642b73b1f7a89ba696784f9fde647ae4",
+      "sha512": "8150d55b424f614a02a85ba2f18dd8cbfa9057d72cdc9fc4bc2278ed69aef6adcb29e87d2ead1fdafd660f17de586bbb36280ec9be6723300735a8b0e427fb7a",
+      "size": 227,
+      "url": "https://github.com/Pokereport-Minecraft/luna-eternal-pack/releases/download/pack-assets-0.6.14/player-defaults-4692cd8c64-battlecam.json",
+      "urls": [
+        "https://github.com/Pokereport-Minecraft/luna-eternal-pack/releases/download/pack-assets-0.6.14/player-defaults-4692cd8c64-battlecam.json"
       ],
       "once": true
     }
