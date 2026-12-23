@@ -1,5 +1,5 @@
 {
-  "packVersion": "0.6.16",
+  "packVersion": "0.6.17",
   "minecraft": "1.21.1",
   "fabricLoader": "0.19.5",
   "server": {
@@ -1420,12 +1420,12 @@
     },
     {
       "path": "mods/lunaeternal-0.1.0.jar",
-      "sha1": "3ee9c8e39bfb28427f892313e82d937ac24f5047",
-      "sha512": "3b59bde9d8ba14b8ed27a882098cc241d01d544969ac8f35a0ccbd3a8813962e1edb41aba7b36fd8e8ba8ad5218c9b1750ed248be85b7e48ebbf8b705cf47c72",
-      "size": 352569237,
-      "url": "https://github.com/Pokereport-Minecraft/luna-eternal-pack/releases/download/pack-assets-0.6.16/lunaeternal-0.1.0.jar",
+      "sha1": "d459325396206b3afa8269d39a1587256f78e388",
+      "sha512": "742852578f988b8523af2c64aabefd518cc78139308676f47fa894de03baeee795c0a8cd44f1c45db59fd607899c948c7864c890d35b5ccbb6dc4eef9ce36e2b",
+      "size": 353045344,
+      "url": "https://github.com/Pokereport-Minecraft/luna-eternal-pack/releases/download/pack-assets-0.6.17/lunaeternal-0.1.0.jar",
       "urls": [
-        "https://github.com/Pokereport-Minecraft/luna-eternal-pack/releases/download/pack-assets-0.6.16/lunaeternal-0.1.0.jar"
+        "https://github.com/Pokereport-Minecraft/luna-eternal-pack/releases/download/pack-assets-0.6.17/lunaeternal-0.1.0.jar"
       ]
     },
     {
@@ -1811,12 +1811,12 @@
     },
     {
       "path": "mods/cobblemonneoanimation-1.2.0-neo.1.jar",
-      "sha1": "f74546505156e8a08193498cbe7391de5fcd6f43",
-      "sha512": "0536f4d25e2ad6b702e98f89d7c2b7385acdd7cef4543e7f3ac27efaaed8e3515efa6300d962dbe9dc7e7dc5d870f3c285dd284acde727a01e899180c039bc5d",
-      "size": 29822444,
-      "url": "https://github.com/Pokereport-Minecraft/luna-eternal-pack/releases/download/pack-assets-0.6.11/cobblemonneoanimation-1.2.0-neo.1.jar",
+      "sha1": "3d9c3a1c17fe1de36715b2e044a0ee5cbef7fe2e",
+      "sha512": "55a53585809ee80ef60f7785e29fc3a2ff4f1906da3692ddc859150d9b417c94c455f490339d346fa81e70798739dc038d564fb05ce7cb2dce83ec8f1e8e57e6",
+      "size": 30938259,
+      "url": "https://github.com/Pokereport-Minecraft/luna-eternal-pack/releases/download/pack-assets-0.6.17/cobblemonneoanimation-1.2.0-neo.1.jar",
       "urls": [
-        "https://github.com/Pokereport-Minecraft/luna-eternal-pack/releases/download/pack-assets-0.6.11/cobblemonneoanimation-1.2.0-neo.1.jar"
+        "https://github.com/Pokereport-Minecraft/luna-eternal-pack/releases/download/pack-assets-0.6.17/cobblemonneoanimation-1.2.0-neo.1.jar"
       ]
     },
     {
@@ -1880,6 +1880,26 @@
         "https://github.com/Pokereport-Minecraft/luna-eternal-pack/releases/download/pack-assets-0.6.14/player-defaults-4692cd8c64-battlecam.json"
       ],
       "once": true
+    },
+    {
+      "path": "mods/pokereport-juicio-lunar-1.0.0.jar",
+      "sha1": "35a12f2fde2c2b320f89ddae192f5b026d390ecc",
+      "sha512": "6c653ef479c9037cbb751e7f54e9662cc8070cccc9e1a5afd41c1930f4d28d18482d7ee774a7c67151977b2c543d1df3bb99eda6af9189bb0fe5488c8e961872",
+      "size": 8213,
+      "url": "https://github.com/Pokereport-Minecraft/luna-eternal-pack/releases/download/pack-assets-0.6.17/pokereport-juicio-lunar-1.0.0.jar",
+      "urls": [
+        "https://github.com/Pokereport-Minecraft/luna-eternal-pack/releases/download/pack-assets-0.6.17/pokereport-juicio-lunar-1.0.0.jar"
+      ]
+    },
+    {
+      "path": "mods/pokereport-juicio-lunar-recursos-1.0.0.jar",
+      "sha1": "1af9c2beb135c326dfd265764f02dffdf96f7dcc",
+      "sha512": "93c305e12995055d8df7eb05f66f0285ca2d7d9addd7a8e6614208d93b60d00b2e0e21bcd9566ed4a7ebd294864e04a3b6f9957de35ba3b0437581b01ff291b8",
+      "size": 956456,
+      "url": "https://github.com/Pokereport-Minecraft/luna-eternal-pack/releases/download/pack-assets-0.6.17/pokereport-juicio-lunar-recursos-1.0.0.jar",
+      "urls": [
+        "https://github.com/Pokereport-Minecraft/luna-eternal-pack/releases/download/pack-assets-0.6.17/pokereport-juicio-lunar-recursos-1.0.0.jar"
+      ]
     }
   ],
   "release_status": "stable"
