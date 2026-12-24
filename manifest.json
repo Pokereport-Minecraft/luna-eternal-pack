@@ -1,5 +1,5 @@
 {
-  "packVersion": "0.6.17",
+  "packVersion": "0.6.18",
   "minecraft": "1.21.1",
   "fabricLoader": "0.19.5",
   "server": {
@@ -1893,12 +1893,12 @@
     },
     {
       "path": "mods/pokereport-juicio-lunar-recursos-1.0.0.jar",
-      "sha1": "1af9c2beb135c326dfd265764f02dffdf96f7dcc",
-      "sha512": "93c305e12995055d8df7eb05f66f0285ca2d7d9addd7a8e6614208d93b60d00b2e0e21bcd9566ed4a7ebd294864e04a3b6f9957de35ba3b0437581b01ff291b8",
-      "size": 956456,
-      "url": "https://github.com/Pokereport-Minecraft/luna-eternal-pack/releases/download/pack-assets-0.6.17/pokereport-juicio-lunar-recursos-1.0.0.jar",
+      "sha1": "bdefec9bd30462119329726b4b263099f24c44b1",
+      "sha512": "2a3d07f76f893353dd1c836d5bda2dcae8eb40f57ad174480e28094a78bc0cdc9073351fbe6c09de38bbb3afb27cd7ea015a90fa32eeab1de4aa50fc334cc8c6",
+      "size": 957320,
+      "url": "https://github.com/Pokereport-Minecraft/luna-eternal-pack/releases/download/pack-assets-0.6.18/pokereport-juicio-lunar-recursos-1.0.0.jar",
       "urls": [
-        "https://github.com/Pokereport-Minecraft/luna-eternal-pack/releases/download/pack-assets-0.6.17/pokereport-juicio-lunar-recursos-1.0.0.jar"
+        "https://github.com/Pokereport-Minecraft/luna-eternal-pack/releases/download/pack-assets-0.6.18/pokereport-juicio-lunar-recursos-1.0.0.jar"
       ]
     }
   ],
