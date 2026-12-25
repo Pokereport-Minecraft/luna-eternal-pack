@@ -1899,6 +1899,15 @@
       "urls": [
         "https://github.com/Pokereport-Minecraft/luna-eternal-pack/releases/download/pack-assets-0.6.18/pokereport-juicio-lunar-recursos-1.0.0.jar"
       ]
+    },
+    {
+      "path": "mods/pokereport-regalo-navidad-1.0.0.jar",
+      "sha1": "b6374462ffcc35603e8443f7bd00574ba4fddbf6",
+      "size": 82216,
+      "url": "https://github.com/Pokereport-Minecraft/luna-eternal-pack/releases/download/pack-assets-0.4.43/pokereport-regalo-navidad-1.0.0-b6374462ff.jar",
+      "urls": [
+        "https://github.com/Pokereport-Minecraft/luna-eternal-pack/releases/download/pack-assets-0.4.43/pokereport-regalo-navidad-1.0.0-b6374462ff.jar"
+      ]
     }
   ],
   "release_status": "stable"
