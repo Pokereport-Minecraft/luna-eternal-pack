@@ -1,5 +1,5 @@
 {
-  "packVersion": "0.6.19",
+  "packVersion": "0.6.20",
   "minecraft": "1.21.1",
   "fabricLoader": "0.19.5",
   "server": {
@@ -1420,11 +1420,12 @@
     },
     {
       "path": "mods/lunaeternal-0.1.0.jar",
-      "sha1": "063ae990d95d3be254e463b30208b65276f41c6c",
-      "size": 353097223,
-      "url": "https://github.com/Pokereport-Minecraft/luna-eternal-pack/releases/download/pack-assets-0.4.43/lunaeternal-0.1.0-063ae990d9.jar",
+      "sha1": "eabf2f1be73d76c415f9b5692b94031c976e859e",
+      "sha512": "33d4b866ec950f40bd265b6460e1218ca5ea3561d4e3eda1c694e677c2b1d28c9d1a3f427da5ec02fe42971dceec529e14f95b623c657f5a383eda3da86f3761",
+      "size": 353055425,
+      "url": "https://github.com/Pokereport-Minecraft/luna-eternal-pack/releases/download/pack-assets-0.6.19/lunaeternal-0.1.0.jar",
       "urls": [
-        "https://github.com/Pokereport-Minecraft/luna-eternal-pack/releases/download/pack-assets-0.4.43/lunaeternal-0.1.0-063ae990d9.jar"
+        "https://github.com/Pokereport-Minecraft/luna-eternal-pack/releases/download/pack-assets-0.6.19/lunaeternal-0.1.0.jar"
       ]
     },
     {
@@ -1901,12 +1902,21 @@
       ]
     },
     {
+      "path": "mods/pokereport-lunita-1.0.0.jar",
+      "sha1": "edf61f937d2b03a6f0f9d4dda7a4e51a58af7790",
+      "size": 36136,
+      "url": "https://github.com/Pokereport-Minecraft/luna-eternal-pack/releases/download/pack-assets-0.6.20/pokereport-lunita-1.0.0.jar",
+      "urls": [
+        "https://github.com/Pokereport-Minecraft/luna-eternal-pack/releases/download/pack-assets-0.6.20/pokereport-lunita-1.0.0.jar"
+      ]
+    },
+    {
       "path": "mods/pokereport-regalo-navidad-1.0.0.jar",
       "sha1": "bf969245f0eeec753243feccf341abb820f5ff5c",
       "size": 140012,
-      "url": "https://github.com/Pokereport-Minecraft/luna-eternal-pack/releases/download/pack-assets-0.4.43/pokereport-regalo-navidad-1.0.0-bf969245f0.jar",
+      "url": "https://github.com/Pokereport-Minecraft/luna-eternal-pack/releases/download/pack-assets-0.6.20/pokereport-regalo-navidad-1.0.0.jar",
       "urls": [
-        "https://github.com/Pokereport-Minecraft/luna-eternal-pack/releases/download/pack-assets-0.4.43/pokereport-regalo-navidad-1.0.0-bf969245f0.jar"
+        "https://github.com/Pokereport-Minecraft/luna-eternal-pack/releases/download/pack-assets-0.6.20/pokereport-regalo-navidad-1.0.0.jar"
       ]
     }
   ],
