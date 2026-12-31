@@ -1,5 +1,5 @@
 {
-  "packVersion": "0.6.20",
+  "packVersion": "0.6.22",
   "minecraft": "1.21.1",
   "fabricLoader": "0.19.5",
   "server": {
@@ -1811,12 +1811,12 @@
     },
     {
       "path": "mods/cobblemonneoanimation-1.2.0-neo.1.jar",
-      "sha1": "3d9c3a1c17fe1de36715b2e044a0ee5cbef7fe2e",
-      "sha512": "55a53585809ee80ef60f7785e29fc3a2ff4f1906da3692ddc859150d9b417c94c455f490339d346fa81e70798739dc038d564fb05ce7cb2dce83ec8f1e8e57e6",
-      "size": 30938259,
-      "url": "https://github.com/Pokereport-Minecraft/luna-eternal-pack/releases/download/pack-assets-0.6.17/cobblemonneoanimation-1.2.0-neo.1.jar",
+      "sha1": "57771c65c949042ee89c551708d587aeb0adef11",
+      "sha512": "bd2167e1f4c3e3c29e6507015f983e298e32ea43b2b94840fa44ed3ba72138f91fc960070cf7ea77dbe579bba5894f9f9771d7a692850584bd4831093e6f1cac",
+      "size": 59415778,
+      "url": "https://github.com/Pokereport-Minecraft/luna-eternal-pack/releases/download/pack-assets-0.6.22/cobblemonneoanimation-1.2.0-neo.1.jar",
       "urls": [
-        "https://github.com/Pokereport-Minecraft/luna-eternal-pack/releases/download/pack-assets-0.6.17/cobblemonneoanimation-1.2.0-neo.1.jar"
+        "https://github.com/Pokereport-Minecraft/luna-eternal-pack/releases/download/pack-assets-0.6.22/cobblemonneoanimation-1.2.0-neo.1.jar"
       ]
     },
     {
@@ -1917,6 +1917,15 @@
       "url": "https://github.com/Pokereport-Minecraft/luna-eternal-pack/releases/download/pack-assets-0.6.20/pokereport-regalo-navidad-1.0.0.jar",
       "urls": [
         "https://github.com/Pokereport-Minecraft/luna-eternal-pack/releases/download/pack-assets-0.6.20/pokereport-regalo-navidad-1.0.0.jar"
+      ]
+    },
+    {
+      "path": "mods/pokereport-recursos-client-0.6.21.jar",
+      "sha1": "c053cfcb33f2732b7c11093a849512545f11df30",
+      "size": 20095223,
+      "url": "https://github.com/Pokereport-Minecraft/luna-eternal-pack/releases/download/pack-assets-0.6.21/pokereport-recursos-client-0.6.21.jar",
+      "urls": [
+        "https://github.com/Pokereport-Minecraft/luna-eternal-pack/releases/download/pack-assets-0.6.21/pokereport-recursos-client-0.6.21.jar"
       ]
     }
   ],
