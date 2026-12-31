@@ -1,5 +1,5 @@
 {
-  "packVersion": "0.6.24",
+  "packVersion": "0.6.25",
   "minecraft": "1.21.1",
   "fabricLoader": "0.19.5",
   "server": {
@@ -1946,6 +1946,16 @@
       "url": "https://github.com/Pokereport-Minecraft/luna-eternal-pack/releases/download/pack-assets-0.6.24/pokereport-quimera-1.0.0.jar",
       "urls": [
         "https://github.com/Pokereport-Minecraft/luna-eternal-pack/releases/download/pack-assets-0.6.24/pokereport-quimera-1.0.0.jar"
+      ]
+    },
+    {
+      "path": "mods/PokeReport-Experimento-1.21.1-1.0.0.jar",
+      "sha1": "43b056a675b498c9666f365d1a43461238b96495",
+      "sha512": "3016df652364da4f064cacc6107abe5eb3c4049d3c28d96854c5402f1340d52e596832d16e4d269f0358849a298e7d6e81f200b87e1c474733b1929cf8eb1445",
+      "size": 6256867,
+      "url": "https://github.com/Pokereport-Minecraft/luna-eternal-pack/releases/download/pack-assets-0.6.25/PokeReport-Experimento-1.21.1-1.0.0.jar",
+      "urls": [
+        "https://github.com/Pokereport-Minecraft/luna-eternal-pack/releases/download/pack-assets-0.6.25/PokeReport-Experimento-1.21.1-1.0.0.jar"
       ]
     }
   ],
