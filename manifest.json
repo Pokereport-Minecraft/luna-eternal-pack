@@ -1,5 +1,5 @@
 {
-  "packVersion": "0.6.23",
+  "packVersion": "0.6.24",
   "minecraft": "1.21.1",
   "fabricLoader": "0.19.5",
   "server": {
@@ -1811,12 +1811,12 @@
     },
     {
       "path": "mods/cobblemonneoanimation-1.2.0-neo.1.jar",
-      "sha1": "57771c65c949042ee89c551708d587aeb0adef11",
-      "sha512": "bd2167e1f4c3e3c29e6507015f983e298e32ea43b2b94840fa44ed3ba72138f91fc960070cf7ea77dbe579bba5894f9f9771d7a692850584bd4831093e6f1cac",
-      "size": 59415778,
-      "url": "https://github.com/Pokereport-Minecraft/luna-eternal-pack/releases/download/pack-assets-0.6.22/cobblemonneoanimation-1.2.0-neo.1.jar",
+      "sha1": "e540d0e935f18f28e07ea91d9c0b33b43c0d8489",
+      "sha512": "b213eb02fada1a15cd5248561d031b8262dc7bcde5a57c69d656ce88462e6376ee9f43d4b365b9ccf29a7e48af99f982b12813b6abaaa30d283e193d9806d4fa",
+      "size": 60509584,
+      "url": "https://github.com/Pokereport-Minecraft/luna-eternal-pack/releases/download/pack-assets-0.6.24/cobblemonneoanimation-1.2.0-neo.1.jar",
       "urls": [
-        "https://github.com/Pokereport-Minecraft/luna-eternal-pack/releases/download/pack-assets-0.6.22/cobblemonneoanimation-1.2.0-neo.1.jar"
+        "https://github.com/Pokereport-Minecraft/luna-eternal-pack/releases/download/pack-assets-0.6.24/cobblemonneoanimation-1.2.0-neo.1.jar"
       ]
     },
     {
@@ -1936,6 +1936,16 @@
       "url": "https://github.com/Pokereport-Minecraft/luna-eternal-pack/releases/download/pack-assets-0.6.23/PokeReport-Identidad-1.21.1-1.0.0.jar",
       "urls": [
         "https://github.com/Pokereport-Minecraft/luna-eternal-pack/releases/download/pack-assets-0.6.23/PokeReport-Identidad-1.21.1-1.0.0.jar"
+      ]
+    },
+    {
+      "path": "mods/pokereport-quimera-1.0.0.jar",
+      "sha1": "8faac5950d9d937d9b9fa1c999f471209b110e88",
+      "sha512": "3790e4a67fbc2cc761817e41265a1d2ba1570a9506fdb1a6eff4adb36df68bc854f5a7606258e2dedbce09a2a511d691d5f436695c012577cc291a42f0a68660",
+      "size": 4117754,
+      "url": "https://github.com/Pokereport-Minecraft/luna-eternal-pack/releases/download/pack-assets-0.6.24/pokereport-quimera-1.0.0.jar",
+      "urls": [
+        "https://github.com/Pokereport-Minecraft/luna-eternal-pack/releases/download/pack-assets-0.6.24/pokereport-quimera-1.0.0.jar"
       ]
     }
   ],
