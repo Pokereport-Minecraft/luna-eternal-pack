@@ -1,5 +1,5 @@
 {
-  "packVersion": "0.6.22",
+  "packVersion": "0.6.23",
   "minecraft": "1.21.1",
   "fabricLoader": "0.19.5",
   "server": {
@@ -1926,6 +1926,16 @@
       "url": "https://github.com/Pokereport-Minecraft/luna-eternal-pack/releases/download/pack-assets-0.6.21/pokereport-recursos-client-0.6.21.jar",
       "urls": [
         "https://github.com/Pokereport-Minecraft/luna-eternal-pack/releases/download/pack-assets-0.6.21/pokereport-recursos-client-0.6.21.jar"
+      ]
+    },
+    {
+      "path": "mods/PokeReport-Identidad-1.21.1-1.0.0.jar",
+      "sha1": "10545864c7e2b10ce7984e05529b3be47da02c3c",
+      "sha512": "7b4514fecb71873182eb262733307cfcaa2a383f7b56d40dd97aeb044e582dd37a37e5b25e31e1025ab13f919d29dc15dd066039e4e7d50cf0835f18cc54fee7",
+      "size": 202873,
+      "url": "https://github.com/Pokereport-Minecraft/luna-eternal-pack/releases/download/pack-assets-0.6.23/PokeReport-Identidad-1.21.1-1.0.0.jar",
+      "urls": [
+        "https://github.com/Pokereport-Minecraft/luna-eternal-pack/releases/download/pack-assets-0.6.23/PokeReport-Identidad-1.21.1-1.0.0.jar"
       ]
     }
   ],
