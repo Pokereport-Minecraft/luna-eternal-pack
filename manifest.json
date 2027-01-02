@@ -1,5 +1,5 @@
 {
-  "packVersion": "0.6.27",
+  "packVersion": "0.6.28",
   "minecraft": "1.21.1",
   "fabricLoader": "0.19.5",
   "server": {
@@ -1965,6 +1965,16 @@
       "url": "https://github.com/Pokereport-Minecraft/luna-eternal-pack/releases/download/pack-assets-0.6.26/pokereport-portada-1.0.0.jar",
       "urls": [
         "https://github.com/Pokereport-Minecraft/luna-eternal-pack/releases/download/pack-assets-0.6.26/pokereport-portada-1.0.0.jar"
+      ]
+    },
+    {
+      "path": "mods/pokereport-pokevoice-1.0.0.jar",
+      "sha1": "1198bf6c559f049a1b14c6b4267dda682a0bfa12",
+      "sha512": "8aad1f9bee111a82da436e97e4afb1c2aa87a6929ad0109f572968b0ea6f81e6f16e32387e39d75b76590fc4e1ae45ac313e9ea8faa4a617d5526024380ef897",
+      "size": 4785578,
+      "url": "https://github.com/Pokereport-Minecraft/luna-eternal-pack/releases/download/pack-assets-0.6.28/pokereport-pokevoice-1.0.0-1198bf6c55.jar",
+      "urls": [
+        "https://github.com/Pokereport-Minecraft/luna-eternal-pack/releases/download/pack-assets-0.6.28/pokereport-pokevoice-1.0.0-1198bf6c55.jar"
       ]
     }
   ],
